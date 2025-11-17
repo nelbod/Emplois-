@@ -1,0 +1,2062 @@
+{
+  "@@locale": "fr",
+  
+  "searchProject": "Rechercher un projet...",
+  "searchService": "Rechercher un service...",
+  "home": "Accueil",
+  "recent": "Récents",
+  "nearby": "Proximité",
+  "bestRated": "Meilleurs",
+  "topRated": "Meilleurs",
+  "map": "Carte",
+  "view": "Voir",
+  "explore": "Explorer",
+  "service": "Service",
+  "by": "Par",
+  "open": "Ouvert",
+  "closed": "Fermé",
+  "onQuote": "Sur devis",
+  
+  "findBestProviders": "Trouvez les meilleurs prestataires",
+  "bookQualityServices": "Réservez facilement des services de qualité",
+  "discoverNewProjects": "Découvrez de nouveaux projets",
+  "findClientsDevelop": "Trouvez vos prochains clients",
+  "findClientsDevelopBusiness": "Trouvez vos prochains clients",
+  "viewProjects": "Voir projets",
+  
+  "popularCategories": "Catégories populaires",
+  "bestServicesWeek": "Meilleurs prestations de la semaine",
+  "topServicesWeek": "Meilleurs prestations de la semaine",
+  "recentAnnouncements": "Annonces récentes",
+  "bestReviews": "Meilleurs avis",
+  "topReviews": "Meilleurs avis",
+  "nearbyServices": "À proximité de vous",
+  "exploreAllServices": "Explorer tous les services",
+  "viewAllCategories": "Voir toutes les catégories",
+  
+  "recentProjects": "Projets récents",
+  "nearbyProjects": "Projets à proximité",
+  "viewAllProjects": "Voir tous les projets",
+  "yourStatistics": "Vos statistiques",
+  "completedServices": "Prestations terminées",
+  "inProgress": "En cours",
+  "unreadMessages": "Messages non lus",
+  "revenueThisMonth": "Revenus ce mois",
+  "offreEnCours" : "Offres en cours",
+  "averageRating": "Note moyenne",
+  "totalReviews": "Total avis",
+  
+  "mostRecentProjects": "Projets les plus récents",
+  "bestProvidersByRating": "Meilleurs prestataires par note",
+  "mostRecentAnnouncements": "Annonces les plus récentes",
+  
+  "noCategoriesAvailableMoment": "Aucune catégorie disponible pour le moment",
+  "noPopularServicesMoment": "Aucune prestation populaire pour le moment",
+  "noRecentAnnouncementsAvailable": "Aucune annonce récente disponible",
+  "noReviewsAvailableMoment": "Aucun avis disponible pour le moment",
+  "noServicesAvailableRegion": "Aucun service disponible dans votre région",
+  "noRecentProjectsAvailable": "Aucun projet récent disponible",
+  "noProjectsAvailableRegion": "Aucun projet disponible dans votre région",
+  "noNewProjectsAvailable": "Aucun nouveau projet disponible",
+  "noWellRatedServicesMoment": "Aucun service bien noté disponible pour le moment",
+  "noNewAnnouncementsAvailable": "Aucune nouvelle annonce disponible",
+  
+  "serviceInteriorRenovation": "Rénovation d'intérieur",
+  "serviceEmergencyPlumbing": "Plomberie urgente",
+  "serviceElectricalInstallation": "Installation électrique",
+  "serviceFacadePainting": "Peinture de façade",
+  "serviceHomeCleaning": "Ménage à domicile",
+  "serviceGardeningMaintenance": "Jardinage & Entretien",
+  "serviceGardening": "Jardinage & Entretien",
+  "serviceConstruction": "Construction",
+  "serviceHomeHairdressing": "Coiffure à domicile",
+  "serviceMassage": "Massage",
+  "serviceAutoRepair": "Réparation automobile",
+  "serviceCarRepair": "Réparation automobile",
+  "serviceAccountingExpertise": "Expertise comptable",
+  "serviceAccounting": "Expertise comptable",
+  "serviceSportsCoaching": "Coaching sportif",
+  
+  "webDevelopment": "développement web",
+  "renovation": "rénovation",
+  "graphicDesign": "design graphique",
+  "plumbing": "plomberie",
+  "electricity": "électricité",
+  "gardening": "jardinage",
+  "cleaning": "nettoyage",
+  "coaching": "coaching",
+  "projectTypeWebDev": "développement web",
+  "projectTypeRenovation": "rénovation",
+  "projectTypeGraphicDesign": "design graphique",
+  "projectTypePlumbing": "plomberie",
+  "projectTypeElectricity": "électricité",
+  "projectTypeGardening": "jardinage",
+  "projectTypeCleaning": "nettoyage",
+  "projectTypeCoaching": "coaching",
+  
+  "categoryIT": "Informatique",
+  "categoryHomeGarden": "Maison & Jardin",
+  "categoryProfessionalServices": "Services Pro",
+  "categoryCrafts": "Artisanat",
+  "categoryWellness": "Bien-être",
+  "categoryTransport": "Transport",
+  
+  "project": "Projet",
+  "projectDetailedDescription": "Description détaillée du projet nécessitant des compétences spécialisées",
+  "client": "Client",
+  
+  "menu": "Menu",
+  "login": "Se connecter",
+  "register": "S'inscrire",
+  "myProfile": "Mon profil",
+  "myServices": "Mes services",
+  "receivedRequests": "Demandes reçues",
+  "myOffers": "Mes offres",
+  "messages": "Messages",
+  "myProjects": "Mes projets",
+  "quotes": "Devis",
+  "myComplaints": "Mes réclamations",
+  "myDisputes": "Mes litiges",
+  "notifications": "Notifications",
+  "notificationsComingSoon": "Notifications - À venir",
+  "settings": "Paramètres",
+  "helpAndFAQ": "Aide et FAQ",
+  "logout": "Déconnexion",
+  "language": "Langue",
+  "cancel": "Annuler",
+  "provider": "Prestataire",
+  "client": "Client",
+  "profile": "Profil",
+  "enabled": "Activées",
+  "disabled": "Désactivées",
+  "emailNotifications": "Notifications par email",
+  "pushNotifications": "Notifications push",
+  "preferences": "Préférences",
+  "darkMode": "Mode sombre",
+  "location": "Localisation",
+  "manageLocationPreferences": "Gérer vos préférences de localisation",
+  "locationSettingsComingSoon": "Paramètres de localisation - À venir",
+  "supportAndHelp": "Support et Aide",
+  "frequentlyAskedQuestions": "Questions fréquemment posées",
+  "contactUs": "Nous contacter",
+  "customerSupportAssistance": "Support client et assistance",
+  "customerSupportComingSoon": "Support client - À venir",
+  "giveFeedback": "Donner un avis",
+  "helpUsImproveApp": "Aidez-nous à améliorer l'application",
+  "feedbackComingSoon": "Feedback - À venir",
+  "legal": "Légal",
+  "privacyPolicy": "Politique de confidentialité",
+  "termsOfService": "Conditions d'utilisation",
+  "about": "À propos",
+  "version": "Version {version}",
+  "@version": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "appName": "Teyago Services",
+  "appDescription": "Plateforme de mise en relation entre clients et prestataires de services.",
+  "account": "Compte",
+  "authentication": "Authentification",
+  "loginToAccessAllFeatures": "Connectez-vous pour accéder à toutes les fonctionnalités",
+  "confirmLogout": "Êtes-vous sûr de vouloir vous déconnecter ?",
+  "deleteAccount": "Supprimer le compte",
+  "deleteAccountWarning": "Cette action est irréversible. Toutes vos données seront définitivement supprimées.",
+  "deleteAccountToImplement": "Suppression de compte - À implémenter",
+  "delete": "Supprimer",
+  "projects": "Projets",
+  "loginTitle": "Se connecter",
+  "email": "Email",
+  "emailHint": "Votre adresse email",
+  "password": "Mot de passe",
+  "passwordHint": "Votre mot de passe",
+  "pleaseEnterEmail": "Veuillez entrer votre email",
+  "pleaseEnterValidEmail": "Veuillez entrer un email valide",
+  "pleaseEnterPassword": "Veuillez entrer votre mot de passe",
+  "forgotPassword": "Mot de passe oublié ?",
+  "loginButton": "Se connecter",
+  "loginFailedCheckCredentials": "Échec de la connexion. Vérifiez vos identifiants.",
+  "connectionError": "Erreur de connexion",
+  "orLoginWithSocial": "Ou connectez-vous avec un compte social",
+  "dontHaveAccount": "Vous n'avez pas de compte ?",
+  "signUp": "S'inscrire",
+  "signUpChooseProfile": "Inscrivez-vous en choisissant votre profil",
+  "clientProfile": "CLIENT",
+  "providerProfile": "PRESTATAIRE",
+  "alreadyHaveAccount": "Vous avez déjà un compte ?",
+  "loginAction": "Se connecter",
+  "clientDescription": "J'ai un projet à réaliser",
+  "providerDescription": "Je propose mes services",
+  "lastName": "Nom",
+  "lastNameHint": "Votre nom",
+  "pleaseEnterLastName": "Veuillez entrer votre nom",
+  "username": "Nom d'utilisateur",
+  "usernameHint": "Votre nom d'utilisateur",
+  "pleaseEnterUsername": "Veuillez entrer votre nom d'utilisateur",
+  "phoneNumber": "Numéro de téléphone",
+  "phoneNumberHint": "Votre numéro de téléphone",
+  "pleaseEnterPhoneNumber": "Veuillez entrer votre numéro de téléphone",
+  "alreadyHaveAccountQuestion": "Vous avez déjà un compte ?",
+  "signUpButton": "S'INSCRIRE",
+  "nextButton": "SUIVANT",
+  "registrationError": "Erreur d'inscription",
+  "forgotPasswordTitle": "Mot de passe oublié",
+  "forgotPasswordDescription": "Veuillez entrer votre adresse e-mail. Vous recevrez un code pour créer un nouveau mot de passe par e-mail.",
+  "sendButton": "ENVOYER",
+  "resetError": "Erreur de réinitialisation",
+  "newPasswordTitle": "Nouveau mot de passe",
+  "createNewPassword": "Créer un nouveau mot de passe",
+  "newPasswordDescription": "Votre nouveau mot de passe doit être différent des mots de passe précédemment utilisés.",
+  "newPassword": "Nouveau mot de passe",
+  "confirmPassword": "Confirmer le mot de passe",
+  "pleaseConfirmPassword": "Veuillez confirmer le mot de passe",
+  "passwordsDoNotMatch": "Les mots de passe ne correspondent pas",
+  "passwordNotStrongEnough": "Votre mot de passe n'est pas assez fort",
+  "passwordResetSuccess": "Mot de passe réinitialisé avec succès",
+  "resetPasswordButton": "RÉINITIALISER LE MOT DE PASSE",
+  "weakPassword": "Faible",
+  "mediumPassword": "Moyen",
+  "strongPassword": "Fort",
+    "atLeast8Characters": "Au moins 8 caractères",
+  "atLeastOneUppercase": "Au moins une lettre majuscule",
+  "atLeastOneLowercase": "Au moins une lettre minuscule",
+  "atLeastOneDigit": "Au moins un chiffre",
+  "atLeastOneSpecialChar": "Au moins un caractère spécial",
+  "editProfile": "Modifier le profil",
+  "changePhoto": "Changer la photo",
+  "companyName": "Nom de l'entreprise",
+  "firstName": "Prénom",
+  "lastName": "Nom",
+  "phone": "Téléphone",
+  "address": "Adresse",
+  "bio": "Bio",
+  "bioHint": "Parlez-nous un peu de vous...",
+  "saveButton": "Sauvegarder",
+  "profileUpdatedSuccessfully": "Profil mis à jour avec succès",
+  "updateError": "Erreur lors de la mise à jour",
+  "noLoggedInUser": "Aucun utilisateur connecté",
+  "error": "Erreur",
+  "pleaseEnterFirstName": "Veuillez entrer votre prénom",
+  "myProfile": "Mon profil",
+  "onlineOneMinuteAgo": "En ligne • il y a une minute",
+  "locationLabel": "Localisation",
+  "defaultLocation": "Cotonou, Littoral, Bénin",
+  "memberSince": "Membre depuis",
+  "myServices": "Mes services",
+  "viewAll": "Voir tout",
+  "noServiceAdded": "Aucun service ajouté",
+  "createFirstService": "Créez votre premier service",
+  "noProjectCreated": "Aucun projet créé",
+  "createFirstProject": "Créez votre premier projet",
+  "completed": "Terminé",
+  "offersCount": "{count, plural, =0{0 offre} =1{1 offre} other{{count} offres}}",
+  "@offersCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "messaging": "Messagerie",
+  "searchMessage": "Rechercher un message...",
+  "allMessages": "Tous les messages",
+  "noConversations": "Aucune conversation",
+  "noResultsFor": "Aucun résultat pour \"{query}\"",
+  "@noResultsFor": {
+    "placeholders": {
+      "query": {
+        "type": "String"
+      }
+    }
+  },
+  "startConversation": "Démarrer une conversation...",
+  "yesterday": "Hier",
+  "online": "En ligne",
+  "noMessagesStartConversation": "Aucun message. Commencez la conversation!",
+  "today": "Aujourd'hui",
+  "yourMessage": "Votre message...",
+  "searchForServices": "Recherche de services...",
+  "allServices": "Tous les services",
+  "noCategoriesAvailable": "Aucune catégorie disponible",
+  "availableProjects": "Projets disponibles",
+  "findBestProjects": "Trouvez les meilleurs projets",
+  "growBusinessQualityClients": "Développez votre activité avec des clients de qualité",
+  "explore": "Explorer",
+  "yourStatistics": "Vos statistiques",
+  "completedServices": "Prestations\nréalisées",
+  "inProgress": "En cours",
+  "messages": "Messages",
+  "monthlyEarnings": "Gains du mois",
+  "averageRating": "Note moyenne",
+  "reviews": "Avis",
+  "searchProjects": "Rechercher des projets",
+  "searchProjectsPlaceholder": "Rechercher des projets...",
+  "noProjectsAvailable": "Aucun projet disponible",
+  "comeBackLaterForNewProjects": "Revenez plus tard pour découvrir de nouveaux projets",
+  "projectRemovedFromFavorites": "Projet retiré des favoris",
+  "projectAddedToFavorites": "Projet ajouté aux favoris",
+  "error": "Erreur: ",
+  "chooseYourDomains": "Choisir vos domaines",
+  "expertiseDomains": "Domaines d'expertise",
+  "selectUpToCategoriesDescription": "Veuillez sélectionner jusqu'à {maxCategories} catégories où vous proposez vos services",
+  "@selectUpToCategoriesDescription": {
+    "placeholders": {
+      "maxCategories": {
+        "type": "int"
+      }
+    }
+  },
+  "selectedCategories": "Sélectionnés: {selected}/{max}",
+  "@selectedCategories": {
+    "placeholders": {
+      "selected": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "noCategoriesAvailable": "Aucune catégorie disponible",
+  "finishRegistration": "TERMINER L'INSCRIPTION",
+  "maxCategoriesSelectionLimit": "Vous pouvez sélectionner au maximum {max} catégories",
+  "@maxCategoriesSelectionLimit": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "selectAtLeastOneCategory": "Veuillez sélectionner au moins une catégorie",
+  "registrationError": "Erreur d'inscription",
+  "errorMessage": "Erreur: {error}",
+  "@errorMessage": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "filter": "Filtrer",
+  "rating": "Rang",
+  "type": "Type",
+  "company": "Entreprise",
+  "freelance": "Freelance",
+  "location": "Localisation",
+  "selectLocation": "Sélectionner une localisation",
+  "back": "Retour",
+  "apply": "Appliquer",
+  
+  "makeOffer": "Proposer une offre",
+  "projectToHandle": "Projet à traiter",
+  "pricing": "Tarification",
+  "proposedPrice": "Prix proposé (AOA) *",
+  "allInclusivePrice": "Votre prix tout compris",
+  "priceRequired": "Le prix est obligatoire",
+  "enterValidPrice": "Veuillez entrer un prix valide",
+  "priceIncludesAllCosts": "Ce prix doit inclure tous vos frais. Vous pourrez négocier avec le client par la suite.",
+  "deliveryTime": "Délai de livraison (en jours)",
+  "deliveryTimeInDays": "Délai en jours *",
+  "daysToCompleteProject": "Nombre de jours pour réaliser le projet",
+  "deliveryTimeRequired": "Le délai est obligatoire",
+  "enterValidDeliveryTime": "Veuillez entrer un délai valide",
+  "accompanimentMessage": "Message d'accompagnement",
+  "detailedProposal": "Votre proposition détaillée *",
+  "explainYourApproach": "Expliquez votre approche, vos compétences, vos références...",
+  "messageRequired": "Le message est obligatoire",
+  "messageMinLength": "Le message doit contenir au moins 50 caractères",
+  "optionsAndWarranties": "Options et garanties",
+  "materialsIncluded": "Matériaux inclus",
+  "priceIncludesMaterials": "Le prix inclut les matériaux nécessaires",
+  "travelCostsIncluded": "Frais de déplacement inclus",
+  "noAdditionalTravelCosts": "Aucun frais supplémentaire pour les déplacements",
+  "warrantyMonths": "Garantie (mois)",
+  "attractiveOfferTips": "Conseils pour une offre attractive",
+  "offerTipsContent": "• Soyez précis dans votre description\n• Montrez votre compréhension du projet\n• Mettez en avant vos compétences clés\n• Proposez un prix compétitif mais juste\n• Respectez les délais demandés",
+  "sendMyOffer": "Envoyer mon offre",
+  "offerSentSuccessfully": "Offre envoyée avec succès !",
+  "errorSendingOffer": "Erreur lors de l'envoi de l'offre",
+  "alreadyMadeOfferForProject": "Vous avez déjà fait une offre pour ce projet",
+  "projectNoLongerAcceptsOffers": "Ce projet n'accepte plus d'offres",
+  "days": "jours",
+  "months": "mois",
+  "fcfa": "AOA",
+  "best": "Meilleurs",
+  "nearbyProjectsTab": "Projets à proximité", 
+  "nearbyServicesTab": "Services à proximité",
+
+ 
+  "providerProfile": "Profil prestataire",
+  "reportProblem": "Signaler un problème", 
+  "requestQuote": "Demander un devis",
+  "presentation": "Présentation",
+  "evaluations": "Évaluations",
+  "gallery": "Galerie",
+  "about": "À propos",
+  "servicesOffered": "Services proposés",
+  "availableOptions": "Options disponibles",
+  "verifiedEvaluations": "Évaluations vérifiées",
+  "writeReview": "Écrire un avis",
+  "noReviewsForService": "Aucun avis pour ce service",
+  "noImagesAvailable": "Aucune image disponible",
+  
+ 
+  "price": "Prix",
+  "onQuotePrice": "Sur devis",
+  "fixedPrice": "Prix fixe",
+  "hourlyPrice": "Prix horaire", 
+  "dailyPrice": "Prix journalier",
+  "negotiablePrice": "Prix négociable",
+  "reviews": "avis",
+  
+
+  "requestQuoteFor": "Demander un devis pour \"{serviceTitle}\"",
+  "@requestQuoteFor": {
+    "placeholders": {
+      "serviceTitle": {
+        "type": "String"
+      }
+    }
+  },
+  "requestSubject": "Objet de demande",
+  "requestSubjectHint": "Ex: Rénovation complète de ma salle de bain",
+  "yourBudgetOptional": "Votre budget (optionnel)",
+  "budgetHint": "Ex: 500000",
+  "yourRequest": "Votre demande",
+  "requestDescriptionHint": "Décrivez votre projet, vos besoins et attentes...",
+  "send": "Envoyer",
+  
+
+  "enterRequestSubject": "Veuillez entrer un objet pour votre demande",
+  "describeYourRequest": "Veuillez décrire votre demande", 
+  "quoteRequestSentSuccess": "Demande de devis envoyée avec succès",
+  "errorSendingQuoteRequest": "Erreur lors de l'envoi de la demande",
+  
+
+  "whatIsYourRating": "Quelle est votre note ?",
+  "avisHintext" : "Ex: Excellent service, très professionnel",
+  "titleAvis" : "Titre de l'avis",
+  "shareYourOpinion": "N'hésitez pas à partager votre opinion\nà propos du service",
+  "yourReview": "Votre avis",
+  "addPhotos": "Ajouter des photos",
+  "sendReview": "ENVOYER UN AVIS",
+  "pleaseGiveRating": "Veuillez attribuer une note",
+  "pleaseWriteComment": "Veuillez écrire un commentaire",
+  "reviewSentSuccess": "Avis envoyé avec succès",
+  "errorSendingReview": "Erreur lors de l'envoi de l'avis",
+  "addImageFeatureNotImplemented": "Fonctionnalité d'ajout d'images pas encore implémentée",
+
+  "servicesSearchTitle": "Services : \"{query}\"",
+  "@servicesSearchTitle": {
+    "placeholders": {
+      "query": {
+        "type": "String"
+      }
+    }
+  },
+  "projectsSearchTitle": "Projets : \"{query}\"",
+  "@projectsSearchTitle": {
+    "placeholders": {
+      "query": {
+        "type": "String"
+      }
+    }
+  },
+  "searchInProgress": "Recherche en cours...",
+  "retry": "Réessayer",
+  "newSearch": "Nouvelle recherche",
+  
+  "searchError": "Erreur lors de la recherche",
+  "noServiceFound": "Aucun service trouvé pour \"{query}\"",
+  "@noServiceFound": {
+    "placeholders": {
+      "query": {
+        "type": "String"
+      }
+    }
+  },
+  "noProjectFound": "Aucun projet trouvé pour \"{query}\"",
+  "@noProjectFound": {
+    "placeholders": {
+      "query": {
+        "type": "String"
+      }
+    }
+  },
+  
+  "resultFound": "{count} résultat trouvé",
+  "@resultFound": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "resultsFound": "{count} résultats trouvés",
+  "@resultsFound": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  
+  "serviceWithoutName": "Service sans nom",
+  "projectWithoutName": "Projet sans nom",
+  "unknownClient": "Client inconnu",
+  "onQuotePrice": "Sur devis",
+
+  "myProjects": "Mes projets",
+  "addProject": "Ajouter un projet",
+  "addProjectTooltip": "Ajouter un projet",
+  "createProject": "Créer un projet",
+  
+  "all": "Tous",
+  "allProjects": "Tous",
+  "openProjects": "Ouverts", 
+  "inProgressProjects": "En cours",
+  "completedProjects": "Terminés",
+  
+  "sessionExpired": "Session expirée",
+  "sessionExpiredMessage": "Votre session a expiré. Veuillez vous reconnecter pour accéder à vos projets.",
+  "cancel": "Annuler",
+  "reconnect": "Se reconnecter",
+  "errorLoading": "Erreur de chargement",
+  "loadingError": "Erreur lors du chargement des projets: {error}",
+  "@loadingError": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "retryAction": "Réessayer",
+  "retry": "Réessayer",
+  
+  "noProjectsInCategory": "Aucun projet dans cette catégorie",
+  "noProjectsYet": "Vous n'avez pas encore de projets",
+  "createFirstProject": "Créez votre premier projet pour commencer",
+  
+  "statusOpen": "Ouvert",
+  "statusInProgress": "En cours", 
+  "statusCompleted": "Terminé",
+  "statusClosed": "Clôturé",
+  "statusPaused": "En pause",
+  "statusCancelled": "Annulé",
+  
+  "views": "vues",
+  "offers": "offres",
+  "viewsCount": "{count} vues",
+  "@viewsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "offersCount": "{count} offres",
+  "@offersCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  
+  "view": "Voir",
+  "close": "Clôturer",
+  "delete": "Supprimer",
+  "closeProject": "Clôturer le projet",
+  "deleteProject": "Supprimer le projet",
+  "closeProjectConfirm": "Êtes-vous sûr de vouloir clôturer ce projet ? Les prestataires ne pourront plus soumettre d'offres.",
+  "deleteProjectConfirm": "Êtes-vous sûr de vouloir supprimer ce projet ? Cette action est irréversible.",
+  "confirm": "Confirmer",
+  
+  "projectClosedSuccess": "Projet clôturé avec succès",
+  "projectDeletedSuccess": "Projet supprimé avec succès",
+  "projectCreatedSuccess": "Projet créé avec succès",
+  
+  "errorMessage": "Erreur: {message}",
+  "@errorMessage": {
+    "placeholders": {
+      "message": {
+        "type": "String"
+      }
+    }
+  },
+  "unauthorizedError": "Non autorisé. Veuillez vous reconnecter.",
+  "networkError": "Erreur de réseau. Vérifiez votre connexion.",
+  "serverError": "Erreur serveur. Réessayez plus tard.",
+
+  "postProject": "Déposer un projet",
+  "publish": "Publier",
+  "receiveQuotesDetail": "Recevez au moins 18 devis en détaillant votre projet",
+  
+  "basicInformation": "Informations de base",
+  "category": "Catégorie",
+  "budget": "Budget",
+  "location": "Localisation",
+  "timingUrgency": "Délais et urgence",
+  "requiredSkills": "Compétences requises",
+  "attachments": "Fichiers joints (optionnel)",
+  "contactPreferences": "Préférences de contact",
+  
+  "projectTitle": "Titre du projet *",
+  "projectTitleHint": "Ex: Création d'un site web e-commerce",
+  "detailedDescription": "Description détaillée *",
+  "detailedDescriptionHint": "Décrivez précisément vos besoins, vos attentes...",
+  "titleRequired": "Le titre est obligatoire",
+  "titleMinLength": "Le titre doit contenir au moins 10 caractères",
+  "descriptionRequired": "La description est obligatoire",
+  "descriptionMinLength": "La description doit contenir au moins 50 caractères",
+  
+  "chooseCategory": "Choisir une catégorie *",
+  "chooseCategoryValidation": "Veuillez choisir une catégorie",
+  
+  "approximateBudget": "Budget approximatif *",
+  "lessThan500": "Moins de 500 AOA",
+  "between500And1000": "500 à 1000 AOA",
+  "between1000And10000": "1000 à 10 000 AOA",
+  "moreThan10000": "10 000 AOA et plus",
+  "requestQuote": "Demande de devis",
+  "maxBudget": "Budget max (AOA)",
+  "budgetTip": "99% des clients trouvent un freelance dans leur budget",
+  
+  "interventionLocation": "Lieu d'intervention *",
+  "locationHint": "Ex: Luanda, Benguela, Huambo...",
+  "locationRequired": "Le lieu est obligatoire",
+  "remoteWorkPossible": "Télétravail possible",
+  "remoteWorkDescription": "Le prestataire peut travailler à distance",
+  
+  "projectUrgency": "Urgence du projet *",
+  "notUrgent": "Pas urgent",
+  "moderatelyUrgent": "Modérément urgent",
+  "urgent": "Urgent",
+  "veryUrgent": "Très urgent",
+  "desiredDeadline": "Date limite souhaitée (optionnel)",
+  "chooseDate": "Choisir une date",
+  
+  "addSkill": "Ajouter une compétence",
+  "skillHint": "Ex: PHP, Design graphique...",
+  "add": "Ajouter",
+  "noSkillsAdded": "Aucune compétence ajoutée. Les compétences aident les prestataires à mieux comprendre vos besoins.",
+  
+  "attachmentsDescription": "Ajoutez des documents pour mieux expliquer votre projet (cahier des charges, maquettes, etc.)",
+  "file1": "Fichier 1",
+  "file2": "Fichier 2", 
+  "file3": "Fichier 3",
+  "change": "Changer",
+  "choose": "Choisir",
+  "fileSelectionError": "Erreur lors de la sélection du fichier: {error}",
+  "@fileSelectionError": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  
+  "platformPrivateMessaging": "Messagerie privée de la plateforme",
+  "recommendedForSecurity": "Recommandé pour la sécurité",
+  "showEmailAddress": "Afficher mon adresse email",
+  "emailVisibleToProviders": "(sera affiché aux prestataires)",
+  "showPhoneNumber": "Afficher mon numéro de téléphone",
+  "phoneVisibleToProviders": "(sera affiché aux prestataires)",
+  
+  "projectPublishedSuccess": "Projet publié avec succès !",
+  "publishingError": "Erreur lors de la publication: {error}",
+  "@publishingError": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "pleaseEnterPrice": "Veuillez entrer un prix",
+  "pleaseEnterDeliveryTime": "Veuillez entrer un délai de livraison",
+  "pleaseEnterMessage": "Veuillez entrer un message",
+  "messageMinLength50": "Le message doit contenir au moins 50 caractères",
+  "pleaseEnterValidPrice": "Veuillez entrer un prix valide",
+  "pleaseEnterValidDeliveryTime": "Veuillez entrer un délai de livraison valide",
+  "errorTitle": "Erreur",
+  "ok": "OK",
+  "offerSendingError": "Erreur lors de l'envoi de l'offre",
+  "alreadyMadeOfferProject": "Vous avez déjà fait une offre pour ce projet",
+  "projectNoLongerAcceptsOffers": "Ce projet n'accepte plus d'offres",
+  "addedToFavorites": "Ajouté aux favoris",
+  "removedFromFavorites": "Retiré des favoris",
+  "discoverProject": "Découvrez ce projet : {title} - {description}",
+  "@discoverProject": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      },
+      "description": {
+        "type": "String"
+      }
+    }
+  },
+  "cannotOpenFile": "Impossible d'ouvrir le fichier",
+  "makeOffer": "Faire une offre",
+  "proposedPrice": "Prix proposé",
+  "messageForClient": "Message pour le client",
+  "sendingInProgress": "Envoi en cours...",
+  "projectDescription": "Description du projet",
+  "requiredSkills": "Compétences requises",
+  "views": "vues",
+  "offers": "offres",
+  "attachments": "Pièces jointes",
+  "offersTab": "Offres ({count})",
+  "@offersTab": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "activity": "Activité",
+  "noOffersReceived": "Aucune offre reçue",
+  "providersCanSendOffers": "Les prestataires peuvent envoyer des offres pour ce projet",
+  "projectActivityToImplement": "Activité du projet (à implémenter)",
+  "sendOffer": "Envoyer une offre",
+  "urgent": "Urgent",
+  "moderate": "Modéré",
+  "notRushed": "Pas pressé",
+   
+  "genericClientType": "Client particulier",
+  "genericReviewTitle": "Avis client",
+  "recently": "Récemment",
+  "serviceNotAvailable": "Service non disponible",
+  "daysAgo": "Il y a {count} jour{count, plural, =1{} other{s}}",
+  "@daysAgo": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hoursAgo": "Il y a {count}h",
+  "@hoursAgo": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "monthsAgo": "Il y a {count} mois",
+  "@monthsAgo": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "myOffers": "Mes offres",
+  "allOffers": "Toutes",
+  "pendingOffers": "En attente",
+  "acceptedOffers": "Acceptées",
+  "rejectedOffers": "Rejetées",
+  "withdrawnOffers": "Retirées",
+  "noOffersFound": "Aucune offre trouvée",
+  "yourSubmittedOffers": "Vos offres soumises apparaîtront ici",
+  "browseProjects": "Parcourir les projets",
+  "backButton": "Retour",
+  "projectUntitled": "Projet sans titre",
+  "proposedPrice": "Prix proposé",
+  "days": "jours",
+  "message": "Message",
+  "materialsIncluded": "Matériaux inclus",
+  "travelCostsIncluded": "Frais de déplacement inclus",
+  "warranty": "Garantie",
+  "months": "mois",
+  "viewProject": "Voir projet",
+  "withdrawOffer": "Retirer",
+  "withdrawOfferTitle": "Retirer l'offre",
+  "withdrawOfferConfirm": "Êtes-vous sûr de vouloir retirer cette offre ? Cette action est irréversible.",
+  "cancel": "Annuler",
+  "withdraw": "Retirer",
+  "offerWithdrawnSuccess": "Offre retirée avec succès",
+  "error": "Erreur",
+  "missingOfferId": "ID de l'offre manquant",
+  "pending": "En attente",
+  "accepted": "Acceptée",
+  "rejected": "Rejetée",
+  "withdrawn": "Retirée",
+  "unknown": "Inconnu",
+  "timeAgo": "Il y a",
+  "daysAgo": "Il y a {count} jour{count, plural, =1{} other{s}}",
+  "@daysAgo": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hoursAgo": "Il y a {count}h",
+  "@hoursAgo": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "justNow": "À l'instant",
+  "project": "Projet",
+  "createComplaint": "Créer une réclamation",
+  "reportProblem": "Signaler un problème",
+  "complaintAgainstClient": "Réclamation contre un client",
+  "reportProblemTitle": "Signalement d'un problème",
+
+  "complaintDescription": "Utilisez ce formulaire pour signaler un problème avec un client. Notre équipe examinera votre réclamation.",
+  "reportProblemDescription": "Signalez un problème avec un prestataire. Notre équipe de modération examinera votre demande.",
+
+  "step1SelectProvider": "Étape 1: Sélectionner le prestataire concerné",
+  "step2SelectService": "Étape 2: Service concerné (optionnel)",
+  "step1ClientInfo": "Étape 1: Informations sur le client",
+  "step2ComplaintNature": "Étape 2: Nature de la réclamation",
+  "step3ProblemNature": "Étape 3: Nature du problème",
+  "step3ComplaintDetails": "Étape 3: Détails de la réclamation",
+  "step4DisputeDetails": "Étape 4: Détails du litige",
+
+  "concernedProvider": "Prestataire concerné",
+  "concernedServiceOptional": "Service concerné (optionnel)",
+  "clientNameOrEmail": "Nom du client ou email",
+  "clientNameOrEmailHint": "Ex: Jean Dupont ou jean.dupont@email.com",
+  "selectReason": "Sélectionner la raison",
+  "complaintTitle": "Titre de la réclamation",
+  "disputeTitle": "Titre du litige",
+  "describeClientProblem": "Décrivez le comportement problématique du client...",
+  "describeProviderProblem": "Décrivez le problème rencontré avec le prestataire...",
+
+  "serviceNotAsDescribed": "Service non conforme à la description",
+  "significantDelay": "Retard important dans l'exécution",
+  "poorQualityWork": "Travail de mauvaise qualité",
+  "incorrectBilling": "Facturation incorrecte ou injustifiée",
+  "unprofessionalBehavior": "Comportement impoli ou non professionnel",
+  "conditionsNotRespected": "Non-respect des conditions convenues",
+  "providerUnreachable": "Prestataire injoignable",
+  "otherProblem": "Autre problème",
+
+  "clientNotResponding": "Client ne répond pas aux messages",
+  "lateOrRefusedPayment": "Paiement en retard ou refusé",
+  "excessiveDemands": "Demandes excessives hors contrat",
+  "disrespectfulBehavior": "Comportement irrespectueux",
+  "abusiveContractCancellation": "Annulation abusive du contrat",
+  "falseAccusations": "Fausses accusations",
+  "otherClientProblem": "Autre problème avec le client",
+
+  "noProvidersAvailable": "Aucun prestataire disponible. Veuillez réessayer.",
+  "noServicesFoundForProvider": "Aucun service trouvé pour ce prestataire",
+  "noSpecificService": "Aucun service spécifique",
+
+  "pleaseSelectProvider": "Veuillez sélectionner un prestataire",
+  "pleaseProvideClientInfo": "Veuillez renseigner les informations du client",
+  "pleaseSelectReason": "Veuillez sélectionner une raison",
+  "pleaseEnterTitle": "Veuillez saisir un titre",
+  "titleMinLength": "Le titre doit contenir au moins 10 caractères",
+  "pleaseDescribeProblem": "Veuillez décrire le problème",
+  "descriptionMinLength": "La description doit contenir au moins 20 caractères",
+
+  "complaintCreatedSuccessfully": "Réclamation créée avec succès",
+  "disputeCreatedSuccessfully": "Litige créé avec succès",
+  "errorCreating": "Erreur lors de la création",
+  "errorLoadingServices": "Erreur lors du chargement des services:",
+  "creationInProgress": "Création en cours...",
+  "createComplaint": "Créer la réclamation",
+  "createDispute": "Créer le litige",
+  "detailedDescription": "Description détaillée",
+  "myComplaints": "Mes réclamations",
+  "myDisputes": "Mes litiges",
+  "newComplaint": "Nouvelle réclamation",
+  "newDispute": "Nouveau litige",
+
+  "summary": "Résumé",
+  "openComplaints": "Réclamations ouvertes",
+  "openDisputes": "Litiges ouverts",
+  "inProcessing": "En traitement",
+  "underReview": "En examen",
+  "resolvedComplaints": "Résolues",
+  "resolvedDisputes": "Résolus",
+
+  "complaintsCenter": "Centre de réclamations",
+  "disputesCenter": "Centre de litiges",
+  "manageComplaintsDescription": "Gérez vos réclamations contre les clients et suivez leur traitement.",
+  "reportProblemsDescription": "Signalez des problèmes avec les prestataires et suivez leur résolution.",
+
+  "statistics": "Statistiques",
+  "total": "Total",
+  "openFeminine": "Ouvertes",
+  "openMasculine": "Ouverts",
+  "resolvedFeminine": "Résolues",
+  "resolvedMasculine": "Résolus",
+  "closedFeminine": "Fermées",
+  "closedMasculine": "Fermés",
+
+  "recentComplaints": "Réclamations récentes",
+  "recentDisputes": "Litiges récents",
+
+  "client": "Client",
+  "provider": "Prestataire",
+
+  "noComplaints": "Aucune réclamation",
+  "noDisputes": "Aucun litige",
+  "noComplaintsDescription": "Vous n'avez créé aucune réclamation pour le moment.",
+  "noDisputesDescription": "Vous n'avez signalé aucun problème pour le moment.",
+
+  "cannotOpenDispute": "Impossible d'ouvrir ce litige",
+  "unknown": "Inconnu",   
+  "quoteRequests": "Demandes de devis",
+  
+  "pending": "En attente",
+  "accepted": "Acceptées",
+  "completed": "Terminées",
+  "rejected": "Rejetées",
+  
+  "noPendingRequests": "Aucune demande en attente",
+  "noAcceptedRequests": "Aucune demande acceptée",
+  "noCompletedRequests": "Aucune demande terminée",
+  "noRequests": "Aucune demande",
+  
+  "client": "Client",
+  "budget": "Budget",
+  "date": "Date",
+  "description": "Description",
+  "notSpecified": "Non spécifié",
+  "unknown": "Inconnu",
+  
+  "accept": "Accepter",
+  "reject": "Rejeter",
+  "markAsCompleted": "Marquer comme terminé",
+  
+  "requestDetails": "Détails de la demande",
+  "requestSubject": "Objet de la demande",
+  
+  "statusUpdatedSuccessfully": "Statut mis à jour avec succès",
+  "errorUpdatingStatus": "Erreur lors de la mise à jour du statut",
+  "error": "Erreur:",
+  "noServicesAvailable": "Aucun service disponible dans cette catégorie",
+  "tryAnotherCategory": "Revenez plus tard ou essayez une autre catégorie",
+  "filters": "Filtres",
+  "allServices": "Tous",
+  "searchServices": "Rechercher des services",
+  "servicesInCategory": "Services - {categoryName}",
+  "projectInformation": "Informations du projet",
+  "remoteWork": "Travail à distance",
+  "possible": "Possible",
+  "urgency": "Urgence",
+  "normal": "Normal",
+  "location": "Localisation",
+  "views": "Vues",
+  "offers": "Offres",
+  "budget": "Budget",
+  "description": "Description",
+  "requiredSkills": "Compétences requises",
+  "attachments": "Pièces jointes",
+  "open": "Ouvert",
+  "messageForClient": "Message pour le client",
+  "materialsIncluded": "Matériaux inclus",
+  "travelCostsIncluded": "Frais de déplacement inclus",
+  "sendMyOffer": "Envoyer mon offre",
+  "sendingInProgress": "Envoi en cours...",
+  "pleaseEnterPrice": "Veuillez saisir un prix",
+  "pleaseEnterDeliveryTime": "Veuillez saisir un délai de livraison",
+  "pleaseEnterMessage": "Veuillez saisir un message",
+  "messageMinLength50": "Le message doit contenir au moins 50 caractères",
+  "pleaseEnterValidPrice": "Veuillez saisir un prix valide",
+  "pleaseEnterValidDeliveryTime": "Veuillez saisir un délai de livraison valide",
+  "offerSentSuccessfully": "Offre envoyée avec succès",
+  "offerSendingError": "Erreur lors de l'envoi de l'offre",
+  "alreadyMadeOfferProject": "Vous avez déjà fait une offre pour ce projet",
+  "projectNoLongerAcceptsOffers": "Ce projet n'accepte plus d'offres",
+  "errorTitle": "Erreur",
+  "ok": "OK",
+  "addedToFavorites": "Ajouté aux favoris",
+  "removedFromFavorites": "Retiré des favoris",
+  "cannotOpenFile": "Impossible d'ouvrir le fichier",
+  "makeOffer": "Faire une offre",
+  "proposedPrice": "Prix proposé (AOA)",
+  "noOffersReceived": "Aucune offre reçue pour le moment",
+  "providersCanSendOffers": "Les prestataires peuvent envoyer des offres pour ce projet",
+  "projectActivityToImplement": "Activité du projet à implémenter",
+  "sendOffer": "Envoyer une offre",
+  "urgent": "Urgent",
+  "moderate": "Modéré",
+  "notRushed": "Pas pressé",
+  "offersTab": "Offres ({count})",
+  "@offersTab": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "activity": "Activité",
+  "discoverProject": "Découvrez ce projet sur Teyago : {title} - {description}",
+  "@discoverProject": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      },
+      "description": {
+        "type": "String"
+      }
+    }
+  },
+  "monthsAgo": "il y a {count} mois",
+  "@monthsAgo": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "daysAgo": "il y a {count} jours",
+  "@daysAgo": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hoursAgo": "il y a {count} heures", 
+  "@hoursAgo": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "recently": "Récemment",
+  "viewServices": "Voir les services",
+  "viewOnMap": "Voir sur la carte",
+  "providersFound": "prestataires trouvés",
+  "applyFilters": "Appliquer les filtres",
+  "businessType": "Type d'entreprise",
+  "minimumRating": "Note minimum",
+  "searchRadius": "Rayon de recherche",
+  "reset": "Réinitialiser",
+  "yourPosition": "Votre position",
+  "locationPermissionDenied": "Permission de localisation refusée",
+  "@locationPermissionDenied": {
+    "description": "Message affiché quand la permission de localisation est refusée"
+  },
+  
+  "locationEnabled": "Localisation activée",
+  "@locationEnabled": {
+    "description": "Message affiché quand la localisation est activée"
+  },
+  
+  "searchingYourPosition": "Recherche de votre position...",
+  "@searchingYourPosition": {
+    "description": "Message affiché pendant la recherche de position"
+  },
+  
+  "locationPermission": "Permission de localisation",
+  "@locationPermission": {
+    "description": "Titre de la boîte de dialogue de permission"
+  },
+  
+  "locationPermissionDialogContent": "L'accès à votre localisation est nécessaire pour afficher les prestataires à proximité. Vous pouvez activer cette permission dans les paramètres de l'application.",
+  "@locationPermissionDialogContent": {
+    "description": "Contenu de la boîte de dialogue de permission de localisation"
+  },
+  
+  "cancel": "Annuler",
+  "@cancel": {
+    "description": "Bouton d'annulation"
+  },
+  
+  "settings": "Paramètres",
+  "@settings": {
+    "description": "Bouton pour aller aux paramètres"
+  },
+  
+  "locationNotAvailable": "Localisation non disponible",
+  "@locationNotAvailable": {
+    "description": "Message quand la localisation n'est pas disponible"
+  },
+  
+  "enableLocationServices": "Activer les services de localisation",
+  "@enableLocationServices": {
+    "description": "Message pour activer la localisation"
+  },
+  
+  "locationRequired": "Localisation requise",
+  "@locationRequired": {
+    "description": "Titre indiquant que la localisation est requise"
+  },
+  
+  "locationRequiredMessage": "Cette fonctionnalité nécessite l'accès à votre localisation pour fonctionner correctement.",
+  "@locationRequiredMessage": {
+    "description": "Message expliquant pourquoi la localisation est requise"
+  },
+  
+  "retryLocation": "Réessayer",
+  "@retryLocation": {
+    "description": "Bouton pour réessayer d'obtenir la localisation"
+  },
+  
+  "currentLocation": "Position actuelle",
+  "@currentLocation": {
+    "description": "Libellé pour la position actuelle"
+  },
+  
+  "nearbyProviders": "Prestataires à proximité",
+  "@nearbyProviders": {
+    "description": "Titre pour les prestataires à proximité"
+  },
+  "deleteConversation": "Supprimer la conversation",
+  "@deleteConversation": {
+    "description": "Option pour supprimer une conversation"
+  },
+  
+  "muteConversation": "Mettre en sourdine",
+  "@muteConversation": {
+    "description": "Option pour mettre une conversation en sourdine"
+  },
+  
+  "conversationInfo": "Informations de la conversation",
+  "@conversationInfo": {
+    "description": "Option pour voir les informations d'une conversation"
+  },
+  
+  "typeMessage": "Tapez votre message...",
+  "@typeMessage": {
+    "description": "Texte d'aide dans le champ de saisie de message"
+  },
+  
+  "noMessagesYet": "Aucun message pour le moment",
+  "@noMessagesYet": {
+    "description": "Message affiché quand il n'y a pas encore de messages"
+  },
+  
+  "messageSendError": "Erreur lors de l'envoi du message",
+  "@messageSendError": {
+    "description": "Message d'erreur quand l'envoi d'un message échoue"
+  },
+  
+  "sendMessage": "Envoyer le message",
+  "@sendMessage": {
+    "description": "Bouton pour envoyer un message"
+  },
+  
+  "messageDelivered": "Message livré",
+  "@messageDelivered": {
+    "description": "Statut de message livré"
+  },
+  
+  "messageRead": "Message lu",
+  "@messageRead": {
+    "description": "Statut de message lu"
+  },
+  
+  "today": "Aujourd'hui",
+  "@today": {
+    "description": "Libellé pour aujourd'hui"
+  },
+  
+  "yesterday": "Hier",
+  "@yesterday": {
+    "description": "Libellé pour hier"
+  },
+  
+  "online": "En ligne",
+  "@online": {
+    "description": "Statut en ligne"
+  },
+  
+  "offline": "Hors ligne",
+  "@offline": {
+    "description": "Statut hors ligne"
+  },
+  
+  "typing": "Tape...",
+  "@typing": {
+    "description": "Indicateur de frappe"
+  },
+  
+  "lastSeen": "Vu pour la dernière fois",
+  "@lastSeen": {
+    "description": "Dernière connexion"
+  },
+  
+  "deleteMessage": "Supprimer le message",
+  "@deleteMessage": {
+    "description": "Option pour supprimer un message"
+  },
+  
+  "copyMessage": "Copier le message",
+  "@copyMessage": {
+    "description": "Option pour copier un message"
+  },
+  
+  "replyToMessage": "Répondre au message",
+  "@replyToMessage": {
+    "description": "Option pour répondre à un message"
+  },
+  
+  "messageOptions": "Options du message",
+  "@messageOptions": {
+    "description": "Titre du menu d'options de message"
+  },
+  
+  "conversationOptions": "Options de conversation",
+  "@conversationOptions": {
+    "description": "Titre du menu d'options de conversation"
+  },
+  
+  "startConversation": "Commencer une conversation",
+  "@startConversation": {
+    "description": "Bouton pour démarrer une conversation"
+  },
+  
+  "newMessage": "Nouveau message",
+  "@newMessage": {
+    "description": "Titre pour un nouveau message"
+  },
+  
+  "searchConversations": "Rechercher des conversations",
+  "@searchConversations": {
+    "description": "Recherche dans les conversations"
+  },
+  
+  "noConversations": "Aucune conversation",
+  "@noConversations": {
+    "description": "Message quand il n'y a pas de conversations"
+  },
+  
+  "startFirstConversation": "Commencez votre première conversation en contactant un prestataire",
+  "@startFirstConversation": {
+    "description": "Message d'encouragement pour la première conversation"
+  },
+  "projectDetails": "Détails du projet",
+  "remoteOk": "Télétravail OK",
+  "loggedOutSuccessfully": "Vous avez été déconnecté avec succès",
+  "sessionExpired": "Votre session a expiré. Veuillez vous reconnecter.",
+  "verified": "Vérifié",
+  "overview": "Aperçu",
+  "services": "Services",
+  "reviews": "Avis",
+  "description": "Description",
+  "contactInformation": "Informations de contact",
+  "phone": "Téléphone",
+  "email": "Email",
+  "address": "Adresse",
+  "statistics": "Statistiques",
+  "completedJobs": "Prestations",
+  "reviewsCount": "Avis",
+  "experienceYears": "Années",
+  "servicesOffered": "Services proposés",
+  "noServicesListed": "Aucun service listé",
+  "clientReviews": "Avis clients",
+  "loadingReviews": "Chargement des avis...",
+  "detailedReviewsWillBeShown": "Les avis détaillés seront affichés ici",
+  "call": "Appeler",
+  "message": "Message",
+  "startingFrom": "À partir de",
+  "contactProvider": "Contacter le prestataire",
+  "viewProfile": "Voir le profil",
+  "noContactInfo": "Aucune information de contact disponible",
+  "noDescriptionAvailable": "Aucune description disponible",
+  "trustScore": "Score de confiance",
+  "featured": "Mis en avant",
+  "companyType": "Type d'entreprise",
+  "individual": "Particulier",
+  "company": "Entreprise",
+  "freelance": "Freelance",
+  "unknown": "Inconnu",
+  "notAvailable": "Non disponible",
+
+  "profileVerification": "Vérification du profil",
+  "phoneVerification": "Vérification téléphone", 
+  "phoneNotVerified": "Téléphone non vérifié",
+  "phoneVerified": "Téléphone vérifié",
+  "profileNotVerified": "Profil non vérifié",
+  "profileVerified": "Profil vérifié",
+  "verificationInProgress": "Vérification en cours",
+  "verificationRejected": "Vérification rejetée",
+  "verificationRequired": "Vérification requise",
+  
+  "verifyMyPhone": "Vérifier mon téléphone",
+  "verifyMyProfile": "Vérifier mon profil",
+  "submitNewDocuments": "Soumettre de nouveaux documents",
+  "viewStatus": "Voir le statut",
+  "backToProfile": "Retour au profil",
+  "documentTypeDescription" : "Choisissez le type de document",
+  "phoneVerificationDescription": "Vous devez vérifier votre numéro de téléphone",
+  "clientVerificationDescription": "Vous devez vérifier votre compte avec vos documents d'identité",
+  "profileVerificationDescription": "Vous devez vérifier votre profil prestataire",
+  "phoneVerifiedDescription": "Votre numéro de téléphone est vérifié",
+  "profileVerifiedDescription": "Votre profil prestataire est vérifié",
+  "verificationPendingDescription": "Votre demande de vérification est en cours d'examen",
+  "verificationRejectedDescription": "Votre demande a été rejetée. Contactez le support.",
+  "verificationVerified": "Compte vérifié",
+  "verificationVerifiedTitle": "Compte vérifié !",
+  "verificationVerifiedMessage": "Votre compte a été vérifié avec succès. Vous pouvez maintenant utiliser toutes les fonctionnalités.",
+  
+  "verificationNotStarted": "Vérification non commencée",
+  "verificationNotStartedTitle": "Vérification requise",
+  "verificationNotStartedMessage": "Complétez votre vérification pour accéder à toutes les fonctionnalités.",
+  "verificationPendingMessageNoDays": "Votre demande est en cours d'examen.",
+  "processingTime": "Temps habituel de traitement : 24-48 heures utiles",
+  "processingTimeShort": "Traitement sous 24-48h",
+  "verificationInProgressCannotYet": "Votre demande de vérification est en cours. Vous ne pouvez pas encore {action}.",
+  "@verificationInProgressCannotYet": {
+    "placeholders": {
+      "action": {
+        "type": "String"
+      }
+    }
+  },
+  
+  "verificationSecurityNote": "Cette vérification garantit la sécurité de la plateforme.",
+  "verificationPendingWait": "Votre vérification est en cours. Patientez ou soumettez de nouveaux documents.",
+  
+  "clientVerificationRequired": "Vérification requise",
+  "clientVerificationForAction": "Pour {action}, vous devez vérifier votre compte avec vos documents d'identité.",
+  "@clientVerificationForAction": {
+    "placeholders": {
+      "action": {
+        "type": "String"
+      }
+    }
+  },
+  
+  "clientVerificationBenefits": "Cette vérification garantit la confiance et la sécurité sur notre plateforme.",
+  
+  "verificationRejectedResubmit": "Votre demande a été rejetée. Veuillez soumettre de nouveaux documents pour {action}.",
+  "@verificationRejectedResubmit": {
+    "placeholders": {
+      "action": {
+        "type": "String"
+      }
+    }
+  },
+  "accountType": "Type de compte",
+  "individual": "Particulier",
+  "business": "Entreprise", 
+  "individualDescription": "Je propose mes services en tant que personne physique",
+  "businessDescription": "Je représente une entreprise ou société",
+  
+  "businessInformation": "Informations de l'entreprise",
+  "businessName": "Nom de l'entreprise",
+  "businessNameRequired": "Nom de l'entreprise *",
+  "businessNameHint": "Ex: Mon Entreprise SARL",
+  "nifOptional": "NIF (optionnel)",
+  "nifHint": "Numéro d'identification fiscale",
+  "rccmOptional": "Numéro RCCM (optionnel)",
+  "rccmHint": "Numéro d'enregistrement commercial",
+  
+  "identityDocuments": "Documents d'identité",
+  "documentType": "Type de document",
+  "idCard": "Carte d'identité",
+  "passport": "Passeport",
+  "idCardFront": "Carte d'identité (recto)",
+  "idCardBack": "Carte d'identité (verso)",
+  "idCardFrontDescription": "Photo claire de la face avant de votre carte d'identité",
+  "idCardBackDescription": "Photo claire de la face arrière de votre carte d'identité",
+  "passportDescription": "Photo claire de la page principale de votre passeport",
+  
+  "businessDocumentOptional": "Document d'entreprise (optionnel)",
+  "businessDocumentDescription": "RCCM, registre de commerce ou autre document officiel",
+  
+  "photoTips": "Conseils pour de bonnes photos",
+  "photoTipsContent": "• Prenez les photos dans un endroit bien éclairé\\n• Assurez-vous que tous les textes sont lisibles\\n• Évitez les reflets et les ombres\\n• Taille maximum : 5 MB par fichier",
+  
+  "informationReview": "Vérification des informations",
+  "reviewDescription": "Vérifiez vos informations avant de soumettre votre demande.",
+  "documentsProvided": "Documents fournis:",
+  "important": "Important",
+  "importantWarning": "Assurez-vous que toutes les informations sont exactes. Les documents fournis doivent être valides et lisibles. Toute information erronée peut entraîner un rejet de votre demande.",
+  
+  "previous": "Précédent",
+  "next": "Suivant", 
+  "submit": "Soumettre",
+  "submittedInformation": "Informations soumises",
+  "documents": "Documents:",
+  "processingTime": "Délai de traitement habituel : 24-48 heures ouvrées",
+  
+  "rejectionReason": "Raison du rejet :",
+  "submittedDaysAgo": "{days, plural, =0{Soumis aujourd'hui} =1{Soumis il y a 1 jour} other{Soumis il y a {days} jours}}",
+  "@submittedDaysAgo": {
+    "placeholders": {
+      "days": {"type": "int"}
+    }
+  },
+  
+  "yourPhoneNumber": "Votre numéro de téléphone",
+  "sendCodeDescription": "Nous allons envoyer un code de vérification à ce numéro.",
+  "phoneNumber": "Numéro de téléphone",
+  "phoneHint": "61234567",
+  "enterPhoneNumber": "Veuillez saisir votre numéro de téléphone",
+  "phoneNumberTooShort": "Numéro trop court",
+  "sendCode": "Envoyer le code",
+  
+  "enterVerificationCode": "Saisir le code de vérification",
+  "codeDescription": "Un code à 6 chiffres a été envoyé par email",
+  
+  "verificationCode": "Code de vérification",
+  "verifyCode": "Vérifier le code",
+  "changeNumber": "Modifier le numéro",
+  "attemptsRemaining": "Tentatives restantes: {attempts}",
+  "@attemptsRemaining": {
+    "placeholders": {
+      "attempts": {"type": "int"}
+    }
+  },
+  
+  "whyVerifyPhone": "Pourquoi vérifier votre téléphone ?",
+  "phoneVerificationBenefits": "• Protège votre compte contre les accès non autorisés\\n• Permet de récupérer votre compte si nécessaire\\n• Garantit la confiance entre utilisateurs\\n• Requis pour publier des projets et laisser des avis",
+  
+  "verificationSuccess": "Téléphone vérifié avec succès !",
+  "verificationSubmitted": "Demande de vérification soumise avec succès !",
+  "newCodeSent": "Nouveau code envoyé !",
+  "codeSent": "Code de vérification envoyé !",
+
+   "selectCountry": "Sélectionner un pays",
+  "searchCountry": "Rechercher un pays...",
+  "popularCountries": "Populaires",
+  "allCountries": "Tous les pays",
+  "country": "Pays",
+  "countryCode": "Indicatif",
+
+  "angola": "Angola",
+  "benin": "Bénin", 
+  "burkinaFaso": "Burkina Faso",
+  "cameroon": "Cameroun",
+  "capeVerde": "Cap-Vert",
+  "centralAfricanRepublic": "République Centrafricaine",
+  "chad": "Tchad",
+  "congo": "République du Congo",
+  "democraticRepublicCongo": "République Démocratique du Congo",
+  "coteDivoire": "Côte d'Ivoire",
+  "gabon": "Gabon",
+  "gambia": "Gambie",
+  "ghana": "Ghana",
+  "guinea": "Guinée",
+  "guineaBissau": "Guinée-Bissau",
+  "equatorialGuinea": "Guinée équatoriale",
+  "liberia": "Liberia",
+  "mali": "Mali",
+  "mauritania": "Mauritanie",
+  "mozambique": "Mozambique",
+  "niger": "Niger",
+  "nigeria": "Nigéria",
+  "saoTome": "Sao Tomé-et-Principe",
+  "senegal": "Sénégal",
+  "sierraLeone": "Sierra Leone",
+  "togo": "Togo",
+  "france": "France",
+  "portugal": "Portugal",
+  "spain": "Espagne",
+  "italy": "Italie",
+  "germany": "Allemagne",
+  "unitedKingdom": "Royaume-Uni",
+  "switzerland": "Suisse",
+  "belgium": "Belgique",
+  "unitedStates": "États-Unis",
+  "canada": "Canada",
+  "brazil": "Brésil",
+  "argentina": "Argentine",
+  "china": "Chine",
+  "india": "Inde",
+  "japan": "Japon",
+  "morocco": "Maroc",
+  "tunisia": "Tunisie",
+  "algeria": "Algérie",
+  "egypt": "Égypte",
+  "phoneVerificationRequired": "Vérification téléphone requise",
+  "phoneVerificationRequiredMessage": "Pour utiliser cette fonctionnalité, vous devez vérifier votre numéro de téléphone.",
+  "phoneVerificationProtection": "La vérification téléphone protège contre les faux comptes",
+  "cancel": "Annuler",
+  "verifyMyPhone": "Vérifier mon téléphone",
+  "verifyMyAccount" : "Vérifier mon compte",
+  "phoneVerificationForProjects": "Pour publier des projets, vous devez vérifier votre numéro de téléphone.",
+  "phoneVerificationForOffers": "Pour faire des offres, vous devez vérifier votre numéro de téléphone.",
+  "phoneVerificationForMessages": "Pour envoyer des messages, vous devez vérifier votre numéro de téléphone.",
+  "phoneVerificationForReviews": "Pour laisser des avis, vous devez vérifier votre numéro de téléphone.",
+  "phoneVerificationForDisputes": "Pour ouvrir un litige, vous devez vérifier votre numéro de téléphone.",
+  
+  "phoneVerificationBenefit1": "Protection contre les comptes frauduleux",
+  "phoneVerificationBenefit2": "Sécurisation de votre compte",
+  "phoneVerificationBenefit3": "Confiance accrue entre utilisateurs",
+
+  "verify_phone_create_project": "Pour publier un projet et recevoir des offres de prestataires, vous devez d'abord vérifier votre numéro de téléphone. Cela garantit la sécurité et la confiance sur notre plateforme.",
+  "verify_phone_request_quote": "Pour demander un devis personnalisé, vous devez vérifier votre numéro de téléphone. Cette étape nous permet de vous protéger contre les demandes frauduleuses.",
+  "verify_phone_open_dispute": "Pour ouvrir un litige et protéger vos intérêts, vous devez d'abord vérifier votre numéro de téléphone.",
+  "verify_phone_leave_review": "Pour laisser un avis sur un prestataire, vous devez vérifier votre numéro de téléphone afin d'éviter les faux avis.",
+  "verify_phone_start_conversation": "Pour contacter un prestataire, vous devez vérifier votre numéro de téléphone.",
+  "verify_phone_generic": "Pour utiliser cette fonctionnalité, vous devez vérifier votre numéro de téléphone.",
+
+  "verify_provider_create_service": "Pour proposer vos services et recevoir des clients, vous devez d'abord vérifier votre profil prestataire. Envoyez-nous vos documents d'identité pour garantir la confiance de vos futurs clients.",
+  "verify_provider_make_offer": "Pour répondre aux projets clients, vous devez vérifier votre profil prestataire. Cette vérification rassure les clients sur votre identité.",
+  "verify_provider_open_dispute": "Pour ouvrir un litige, vous devez d'abord être un prestataire vérifié sur notre plateforme.",
+  "verify_provider_send_message": "Pour contacter des clients, vous devez vérifier votre profil prestataire.",
+  "verify_provider_generic": "Pour utiliser cette fonctionnalité prestataire, vous devez vérifier votre profil avec vos documents d'identité.",
+  "verify_provider_pending": "Votre vérification est en cours. Patientez ou soumettez de nouveaux documents.",
+  "loginRequired": "Connexion requise",
+  "mustBeLoggedInTo": "Vous devez être connecté pour {actionDescription}.",
+  "profileVerificationRequired": "Vérification profil requise",
+  "verificationInProgressMessage": "Votre demande de vérification est en cours d'examen. Vous ne pouvez pas encore {actionDescription}.",
+  "verificationRejectedMessage": "Votre demande de vérification a été rejetée. Veuillez soumettre de nouveaux documents pour {actionDescription}.",
+
+  "verified": "Vérifié",
+  "notVerified": "Non vérifié", 
+  "verificationPending": "Vérification en cours",
+  "verificationRejected": "Vérification rejetée",
+  "myProfile": "Mon Profil",
+  "viewAll": "Voir tout",
+  "noServicesListed": "Aucun service listé",
+  "services": "Services",
+  "recentProjects": "Projets récents",
+  "edit": "Modifier",
+  "locationDisabled": "Localisation désactivée",
+  "enableLocationToSeeNearby": "Activez la localisation pour voir {type} à proximité",
+  "retry": "Réessayer",
+  "locationActivated": "Localisation activée",
+  "nearbyCount": "{count} {type} à proximité",
+  
+  "providersNearby": "prestataires",
+  "clientsNearby": "clients",
+  "projectsNearby": "projets",
+  
+  "enableLocationForProviders": "Activez la localisation pour voir les prestataires à proximité",
+  "enableLocationForClients": "Activez la localisation pour voir les clients à proximité",
+  "enableLocationForProjects": "Activez la localisation pour voir les projets à proximité",
+  "notifications": "Notifications",
+  "notifications_all": "Toutes",
+  "notifications_unread": "Non lues",
+  "notifications_read": "Lues",
+  "mark_all_as_read": "Marquer toutes comme lues",
+  "marked_all_as_read": "Toutes les notifications marquées comme lues",
+  "error_loading_notifications": "Erreur: {error}",
+  "retry": "Réessayer",
+  "no_notifications_title": "Aucune notification",
+  "no_notifications_subtitle": "Les nouvelles notifications apparaîtront ici",
+  "just_now": "À l'instant",
+  "minutes_ago": "Il y a {minutes} min",
+  "hours_ago": "Il y a {hours}h",
+  "days_ago": "Il y a {days} jour{plural}",
+  "priceExample": "Ex: 350.000",
+  "priceFormatHelper": "Le prix sera formaté automatiquement",
+  "currencyLabel": "AOA",
+
+  "providerOnlyPage": "Cette page est réservée aux prestataires.",
+  "manageMyServices": "Gestion de mes services",
+  "noServicesYet": "Vous n'avez pas encore de services",
+  "addFirstServices": "Ajoutez vos premiers services pour être visible par les clients",
+  "addService": "Ajouter un service",
+  "onQuote": "Sur devis",
+  "edit": "Modifier",
+  "delete": "Supprimer",
+  "confirmDeletion": "Confirmer la suppression",
+  "deleteServiceConfirm": "Êtes-vous sûr de vouloir supprimer ce service ? Cette action est irréversible.",
+  "cancel": "Annuler",
+  "serviceDeletedSuccess": "Service supprimé avec succès",
+  "available": "Disponible",
+  "unavailable": "Indisponible",
+  "verificationRequiredMessage": "Vous devez vérifier votre profil pour ajouter des services",
+  "verify": "Vérifier",
+  "verificationRequiredToSendOffer": "Vous devez vérifier votre profil pour envoyer une offre",
+  "completeVerificationFirst": "Veuillez compléter la vérification de votre profil avant de pouvoir envoyer des offres.",
+  
+  "aboutTeyaGo": "À propos de TeyaGo",
+  "yourTrustedServicesGuide": "TeyaGo — votre guide des services de confiance",
+  "keyFeatures": "Fonctionnalités principales",
+  "exploreServices": "Explorer les services",
+  "exploreServicesDescription": "Découvrez une large gamme de prestataires dans de nombreux domaines",
+  "compareProviders": "Comparer les prestataires", 
+  "compareProvidersDescription": "Analysez les profils, notes et avis pour faire le bon choix",
+  "requestQuotes": "Demander des devis",
+  "requestQuotesDescription": "Obtenez facilement des devis personnalisés de plusieurs prestataires",
+  "shareExperience": "Partager votre expérience",
+  "shareExperienceDescription": "Aidez la communauté en partageant vos avis et recommandations",
+
+ 
+  "acceptOfferTitle": "Accepter cette offre ?",
+  "rejectOfferTitle": "Rejeter cette offre ?",
+  "acceptOfferConfirmation": "En acceptant cette offre, toutes les autres offres pour ce projet seront automatiquement refusées.",
+  "rejectOfferConfirmation": "Cette action est irréversible. Voulez-vous vraiment rejeter cette offre ?",
+  "offerAcceptedSuccessfully": "Offre acceptée avec succès. Toutes les autres offres ont été refusées automatiquement.",
+  "offerRejectedSuccessfully": "Offre rejetée avec succès",
+  "updateFailed": "Échec de la mise à jour",
+  "mustBeLoggedInToContact": "Vous devez être connecté pour contacter un prestataire",
+  "cannotIdentifyProvider": "Impossible d'identifier le prestataire",
+  "conversationOpenError": "Erreur lors de l'ouverture de la conversation",
+  "contactError": "Erreur lors du contact",
+  "permissionDenied": "Permission refusée",
+  "dismiss": "Fermer",
+
+  "addEvidence": "Ajouter une preuve",
+  "evidenceDescription": "Description de la preuve",
+  "description": "Description",
+  "explainWhatThisProves": "Expliquez ce que prouve ce document/image",
+  "pleaseEnterDescription": "Veuillez entrer une description",
+  "descriptionTooShort": "La description doit contenir au moins 10 caractères",
+  "evidenceType": "Type de preuve",
+  "image": "Image",
+  "document": "Document",
+  "selectedFile": "Fichier sélectionné",
+  "removeFile": "Supprimer le fichier",
+  "submitEvidence": "Soumettre la preuve",
+  "pleaseSelectFile": "Veuillez sélectionner un fichier",
+  "fileTooLarge": "Le fichier est trop volumineux (maximum 10 MB)",
+  "evidenceAddedSuccessfully": "Preuve ajoutée avec succès",
+  "errorAddingEvidence": "Erreur lors de l'ajout de la preuve",
+  "uploadingEvidence": "Upload de la preuve en cours...",
+  "pleaseWait": "Veuillez patienter",
+  "uploadTimeout": "Timeout d'upload : le fichier est trop volumineux ou la connexion trop lente",
+  "networkError": "Erreur réseau : vérifiez votre connexion internet",
+  "retry": "Réessayer",
+  "error": "Erreur",
+  "selectImageSource": "Sélectionner la source de l'image",
+  "camera": "Appareil photo",
+  "gallery": "Galerie",
+  "fileLimitsInfo": "Formats acceptés : JPG, PNG, PDF. Taille maximum : 10 MB",
+
+  "verificationServiceNotInitialized": "Service de vérification non initialisé",
+  "verificationServiceNotInitializedMessage": "La vérification protège la sécurité de la plateforme. Veuillez contacter le support si ce problème persiste.",
+  
+  "phoneVerificationRequired": "Vérification téléphone requise",
+  "phoneVerificationForAction": "Pour {actionDescription}, vous devez vérifier votre numéro de téléphone.",
+  "@phoneVerificationForAction": {
+    "placeholders": {
+      "actionDescription": {
+        "type": "String"
+      }
+    }
+  },
+  "phoneVerificationSecurityNote": "Cette vérification protège contre les comptes frauduleux et sécurise votre compte.",
+  "verifyPhone": "Vérifier mon téléphone",
+  
+  "providerVerificationRequired": "Vérification prestataire requise",
+  "providerVerificationForAction": "Pour {actionDescription}, vous devez vérifier votre profil prestataire avec vos documents d'identité.",
+  "@providerVerificationForAction": {
+    "placeholders": {
+      "actionDescription": {
+        "type": "String"
+      }
+    }
+  },
+  "providerVerificationBenefits": "Cette vérification augmente la confiance des clients et vous donne accès à toutes les fonctionnalités prestataire.",
+  "startVerification": "Démarrer la vérification",
+  
+  "verificationInProgress": "Vérification en cours",
+  "verificationInProgressMessage": "Votre demande de vérification est en cours d'examen. Vous ne pouvez pas encore {actionDescription}.",
+  "@verificationInProgressMessage": {
+    "placeholders": {
+      "actionDescription": {
+        "type": "String"
+      }
+    }
+  },
+  
+  "verificationRejected": "Vérification rejetée",
+  "verificationRejectedMessage": "Votre demande de vérification a été rejetée. Veuillez soumettre de nouveaux documents pour {actionDescription}.",
+  "@verificationRejectedMessage": {
+    "placeholders": {
+      "actionDescription": {
+        "type": "String"
+      }
+    }
+  },
+  
+  "viewStatus": "Voir le statut",
+  "submitNewDocuments": "Soumettre de nouveaux documents",
+  "tryAgain": "Réessayer",
+  "backToProfile": "Retour au profil",
+  
+  "serviceNotInitialized": "Service non initialisé",
+  "serviceNotInitializedMessage": "Ce service n'est pas encore configuré. Veuillez contacter le support.",
+  "contactSupport": "Contacter le support",
+  
+  "errorOccurred": "Une erreur s'est produite",
+  "unknownError": "Erreur inconnue",
+  "pleaseContactSupport": "Veuillez contacter le support si le problème persiste",
+  "verificationError": "Erreur de vérification",
+
+  "editService": "Modifier le service",
+  "addCompletedWork": "Ajouter un travail effectué",
+  "mainImage": "Image principale",
+  "addMainImage": "Ajouter une image principale",
+  "basicInformation": "Informations de base",
+  "serviceTitle": "Titre du service",
+  "pleaseEnterTitle": "Veuillez entrer un titre",
+  "category": "Catégorie",
+  "noExpertiseCategoriesSelected": "Vous n'avez pas encore sélectionné de catégories d'expertise",
+  "selectCategory": "Sélectionner une catégorie",
+  "subcategory": "Sous-catégorie",
+  "selectSubcategory": "Sélectionner une sous-catégorie",
+  "description": "Description",
+  "pleaseEnterDescription": "Veuillez entrer une description",
+  "priceType": "Type de prix",
+  "fixedPrice": "Prix fixe",
+  "hourlyPrice": "Prix horaire",
+  "dailyPrice": "Prix journalier",
+  "negotiablePrice": "Prix négociable",
+  "onQuote": "Sur devis",
+  "priceAOA": "Prix (AOA)",
+  "pleaseEnterPrice": "Veuillez entrer un prix",
+  "pleaseEnterValidPrice": "Veuillez entrer un prix valide",
+  "imageGallery": "Galerie d'images",
+  "add": "Ajouter",
+  "galleryImageDescription": "Ajoutez entre 1 et 10 images pour votre galerie ({count}/10)",
+  "@galleryImageDescription": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "imageNumber": "Image {number}",
+  "@imageNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "optionalCaption": "Légende (optionnelle)",
+  "existingImages": "Images existantes",
+  "serviceOptions": "Options du service",
+  "serviceOptionsDescription": "Ajoutez des options ou caractéristiques incluses dans votre service",
+  "noOptionsAdded": "Aucune option ajoutée",
+  "update": "Mettre à jour",
+  "addWork": "Ajouter le travail",
+  "optionNumber": "Option {number}",
+  "@optionNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "optionName": "Nom de l'option",
+  "optionIncludedInBasePrice": "Option incluse dans le prix de base",
+  "additionalPriceAOA": "Prix supplémentaire (AOA)",
+  
+  "errorLoadingExpertiseCategories": "Erreur lors du chargement de vos catégories d'expertise",
+  "errorLoadingSubcategories": "Erreur lors du chargement des sous-catégories",
+  "pleaseSelectCategory": "Veuillez sélectionner une catégorie",
+  "pleaseSelectSubcategory": "Veuillez sélectionner une sous-catégorie",
+  "pleaseAddAtLeastOneGalleryImage": "Veuillez ajouter au moins une image à la galerie",
+  "cannotAddMoreThan10Images": "Vous ne pouvez pas ajouter plus de 10 images",
+  "optionMustHaveDescription": "L'option \"{optionName}\" doit avoir une description",
+  "@optionMustHaveDescription": {
+    "placeholders": {
+      "optionName": {
+        "type": "String"
+      }
+    }
+  },
+  "optionMustHavePrice": "L'option \"{optionName}\" doit avoir un prix car elle n'est pas incluse",
+  "@optionMustHavePrice": {
+    "placeholders": {
+      "optionName": {
+        "type": "String"
+      }
+    }
+  },
+  "serviceAddedSuccessfully": "Service ajouté avec succès",
+  "serviceUpdatedSuccessfully": "Service mis à jour avec succès",
+  "error": "Erreur",
+  "myQuoteRequests": "Mes demandes de devis",
+  "myQuoteRequestsTitle": "Mes demandes de devis",
+  "noQuoteRequestsYet": "Vous n'avez pas encore de demandes",
+  "exploreServicesAndRequest": "Explorez les services et faites vos premières demandes",
+  "provider": "Prestataire",
+  "providerName": "Nom du prestataire",
+  "budgetAmount": "Budget: {amount} AOA",
+  "budgetNotSpecified": "Budget: Non spécifié", 
+  "requestDetailsTitle": "Détails de la demande",
+  "requestSubject": "Objet",
+  "dateLabel": "Date",
+  "descriptionLabel": "Description",
+  "status": "Statut",
+  "createdOn": "Créée le {date}",
+  "requestFrom": "Demande pour {provider}",
+  "viewDetails": "Voir les détails",
+  "closeDetails": "Fermer",
+  "refresh": "Actualiser",
+  "loadingRequests": "Chargement des demandes...",
+  "errorLoadingRequests": "Erreur lors du chargement",
+  "noRequestsFound": "Aucune demande trouvée",
+  "requestId": "Demande #{id}",
+  "submitDate": "Date de soumission",
+  "lastUpdated": "Dernière mise à jour",
+   "disputeDetail": "Détail du litige",
+  "disputeNotFound": "Litige non trouvé",
+  "clientLabel": "Client",
+  "providerLabel": "Prestataire", 
+  "serviceLabel": "Service",
+  "creationDate": "Date de création",
+  "problemDescription": "Description du problème",
+  "proposedSolution": "Solution proposée",
+  "evidenceAndTestimonies": "Preuves et témoignages",
+  "addEvidence": "Ajouter une preuve",
+  "noEvidenceAdded": "Aucune preuve ajoutée",
+  "addComment": "Ajouter un commentaire",
+  "writeYourComment": "Écrivez votre commentaire...",
+  "send": "Envoyer",
+  "loadingDispute": "Chargement du litige...",
+  "refreshDispute": "Actualiser le litige",
+  
+  "disputeStatusOpen": "Ouvert",
+  "disputeStatusUnderReview": "En examen", 
+  "disputeStatusResolved": "Résolu",
+  "disputeStatusClosed": "Fermé",
+  "disputeStatusUnknown": "Inconnu",
+  
+  "disputeOpenMessage": "Votre litige a été ouvert. Notre équipe va l'examiner prochainement.",
+  "disputeUnderReviewMessage": "Votre litige est en cours d'examen par notre équipe.",
+  "disputeResolvedMessage": "Votre litige a été résolu. Merci pour votre patience.",
+  "disputeClosedMessage": "Ce litige a été fermé.",
+  "disputeUnknownMessage": "Statut inconnu",
+  
+  "evidenceBy": "Preuve ajoutée par {user}",
+  "evidenceOn": "le {date}",
+  "downloadFile": "Télécharger le fichier",
+  "viewImage": "Voir l'image",
+  "disputeId": "Litige #{id}",
+  "disputeCreatedOn": "Créé le {date}",
+  "attachedFile": "Fichier joint",
+  "canAddEvidence": "Vous pouvez ajouter des preuves tant que le litige est ouvert",
+  "disputeClosedInfo": "Ce litige a été fermé et ne peut plus être modifié",
+
+  "favorites": "Favoris",
+  "myFavorites": "Mes favoris",
+  "favoriteProjects": "Projets favoris",
+  "favoriteProviders": "Prestataires favoris",
+  "noFavorites": "Aucun favori",
+  "noFavoriteProjects": "Aucun projet en favori",
+  "noFavoriteProviders": "Aucun prestataire en favori",
+  "addToFavorites": "Ajouter aux favoris",
+  "removeFromFavorites": "Retirer des favoris",
+  "favoritesManagement": "Gestion des favoris",
+  
+  "reviews": "Avis",
+  "myReviews": "Mes avis",
+  "reviewsGiven": "Avis donnés",
+  "reviewsReceived": "Avis reçus",
+  "noReviews": "Aucun avis",
+  "noReviewsGiven": "Aucun avis donné",
+  "noReviewsReceived": "Aucun avis reçu",
+  "writeReview": "Écrire un avis",
+  "viewAllReviews": "Voir tous les avis",
+  "rating": "Note",
+  "comment": "Commentaire",
+  "reviewTitle": "Titre de l'avis",
+  "overallRating": "Note globale",
+  "qualityRating": "Qualité",
+  "punctualityRating": "Ponctualité",
+  "valueRating": "Rapport qualité/prix",
+  "reviewDate": "Date de l'avis",
+  "verifiedReview": "Avis vérifié",
+  "reviewSubmitted": "Avis soumis avec succès",
+  "noReviewsGivenSubtitle": "Vous n'avez encore donné aucun avis sur les prestataires",
+  "noReviewsReceivedSubtitle": "Vous n'avez encore reçu aucun avis",
+  "reviewsGivenTitle": "Avis donnés",
+  "reviewsReceivedTitle": "Avis reçus",
+  "company": "Entreprise",
+  "completedProjects": "projets terminés",
+  "commentAddedSuccessfully": "Commentaire ajouté avec succès",
+  "errorAddingComment": "Erreur lors de l'ajout du commentaire",
+  "closeImage": "Fermer",
+
+  "cannotCreateComplaint": "Impossible de créer une réclamation",
+  "cannotCreateComplaintMessage": "Pour pouvoir créer une réclamation contre un client, vous devez avoir au moins un service publié ou une offre acceptée sur un projet.",
+  "addFirstService": "Ajouter mon premier service",
+  
+  "cannotCreateDispute": "Impossible de créer un litige",
+  "cannotCreateDisputeMessage": "Pour pouvoir créer un litige contre un prestataire, vous devez avoir au moins un projet publié ou une demande de devis en cours.",
+  "postFirstProject": "Publier mon premier projet",
+  "noInteractedProviders": "Aucun prestataire avec qui vous avez déjà échangé. Faites d'abord une demande de devis ou publiez un projet.",
+  "noInteractedClients": "Aucun client avec qui vous avez déjà travaillé. Attendez de recevoir des demandes de devis ou des offres acceptées.",
+  "step1SelectClient": "Étape 1 : Sélectionner le client",
+  "concernedClient": "Client concerné",
+  "pleaseSelectClient": "Veuillez sélectionner un client",
+  "providerBio": "Biographie du prestataire",
+  "completedProjects": "Projets réalisés",
+  "projectsCompleted": "projets terminés",
+  "noDataAvailable": "Aucune donnée disponible",
+  "verifiedEvaluations": "Évaluations vérifiées",
+  "noImagesAvailable": "Aucune image disponible",
+  "reportProblem": "Signaler un problème",
+  "reportIssue": "Signaler un problème",
+  "today": "Aujourd'hui",
+  "yesterday": "Hier",
+  "daysAgo": "Il y a {count} jours",
+  "weeksAgo": "Il y a {count} semaine",
+  "weeksAgoPlural": "Il y a {count} semaines",
+  "monthsAgo": "Il y a {count} mois",
+  "monthsAgoPlural": "Il y a {count} mois",
+  "yearsAgo": "Il y a {count} an",
+  "yearsAgoPlural": "Il y a {count} ans",
+  "noReviewsYet": "Aucun avis pour le moment",
+  "beFirstToReview": "Soyez le premier à laisser un avis !",
+  "retry": "Réessayer",
+  "@retry": {
+    "description": "Bouton pour réessayer une action"
+  },
+
+  "noFavoriteProviders": "Aucun prestataire favori",
+  "@noFavoriteProviders": {
+    "description": "Message quand il n'y a pas de prestataires favoris"
+  },
+
+  "exploreProvidersToAddFavorites": "Explorez les prestataires et ajoutez vos préférés pour les retrouver facilement",
+  "@exploreProvidersToAddFavorites": {
+    "description": "Message pour encourager à ajouter des prestataires favoris"
+  },
+
+  "browseProjectsToAddFavorites": "Parcourez les projets disponibles et marquez ceux qui vous intéressent comme favoris",
+  "@browseProjectsToAddFavorites": {
+    "description": "Message pour encourager à ajouter des projets favoris"
+  },
+
+  "reviews": "avis",
+  "@reviews": {
+    "description": "Mot reviews/avis au pluriel"
+  },
+
+  "removeFromFavorites": "Retirer des favoris",
+  "@removeFromFavorites": {
+    "description": "Action de retirer des favoris"
+  },
+
+  "confirmRemoveProviderFromFavorites": "Voulez-vous retirer \"{name}\" de vos prestataires favoris ?",
+  "@confirmRemoveProviderFromFavorites": {
+    "description": "Message de confirmation pour retirer un prestataire des favoris",
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "Jean Dupont"
+      }
+    }
+  },
+
+  "cancel": "Annuler",
+  "@cancel": {
+    "description": "Bouton annuler"
+  },
+
+  "remove": "Retirer",
+  "@remove": {
+    "description": "Bouton retirer/supprimer"
+  },
+
+  "providerRemovedFromFavorites": "Prestataire retiré des favoris",
+  "@providerRemovedFromFavorites": {
+    "description": "Message de confirmation après retrait d'un prestataire des favoris"
+  },
+"selectAccountTypeDescription": "Sélectionnez le type de compte qui correspond à votre activité.",
+"sendDocumentsDescription": "Envoyez-nous vos documents pour vérifier votre identité.",
+"notProvided": "Non renseigné",
+"submissionError": "Erreur lors de la soumission",
+"serviceDetails": "Détails du service",
+"email": "Email",
+"username": "Nom d'utilisateur",
+"password": "Mot de passe",
+"confirmPassword": "Confirmation mot de passe",
+"firstName": "Prénom",
+"lastName": "Nom",
+"phoneNumber": "Téléphone",
+"categories": "Catégories",
+"role": "Rôle",
+"location": "Localisation",
+"title": "Titre",
+"description": "Description",
+"budget": "Budget",
+"deadline": "Date limite",
+"category": "Catégorie",
+
+"errorUnauthorized": "Non autorisé. Veuillez vous reconnecter.",
+"errorServer": "Erreur serveur: {code}",
+"@errorServer": {
+  "placeholders": {
+    "code": {
+      "type": "String"
+    }
+  }
+},
+"error": "Erreur",
+"minBudgetLabel": "Budget minimum (AOA)",
+"maxBudgetLabel": "Budget maximum (AOA)",
+
+"budgetHintMin": "Ex: 5 000",
+"budgetHintMax": "Ex: 10 000",
+
+"minBudgetHelper": "Montant minimum pour votre projet",
+"maxBudgetHelper": "Montant maximum pour votre projet",
+
+"validAmountRequired": "Veuillez entrer un montant valide",
+"amountMustBePositive": "Le montant doit être supérieur à 0",
+"maxBudgetMustBeGreater": "Le budget max doit être supérieur au budget min",
+
+"titleRequired": "Le titre est requis",
+"titleMinLength": "Le titre doit contenir au moins 10 caractères",
+"descriptionRequired": "La description est requise",
+"descriptionMinLength": "La description doit contenir au moins 50 caractères",
+"chooseCategoryValidation": "Veuillez choisir une catégorie",
+"locationRequired": "La localisation est requise",
+
+"approximateBudget": "Budget approximatif",
+"requestQuote": "Sur devis",
+"interventionLocation": "Lieu d'intervention",
+"locationHint": "Ex: Luanda, Angola",
+"remoteWorkPossible": "Travail à distance possible",
+"remoteWorkDescription": "Le prestataire peut travailler à distance",
+"projectUrgency": "Urgence du projet",
+"notUrgent": "Pas urgent",
+"moderatelyUrgent": "Modérément urgent",
+"urgent": "Urgent",
+"veryUrgent": "Très urgent",
+"desiredDeadline": "Date limite souhaitée",
+"chooseDate": "Choisir une date",
+"requiredSkills": "Compétences requises",
+"addSkill": "Ajouter une compétence",
+"skillHint": "Ex: Plomberie, Électricité",
+"add": "Ajouter",
+"noSkillsAdded": "Aucune compétence ajoutée",
+"attachments": "Pièces jointes",
+"attachmentsDescription": "Ajoutez des documents ou images pour mieux décrire votre projet",
+"file1": "Fichier 1",
+"change": "Modifier",
+"choose": "Choisir",
+"fileSelectionError": "Erreur lors de la sélection du fichier : {error}",
+"@fileSelectionError": {
+  "placeholders": {
+    "error": {
+      "type": "String"
+    }
+  }
+},
+"projectPublishedSuccess": "Projet publié avec succès !",
+"publishingError": "Erreur lors de la publication : {error}",
+"@publishingError": {
+  "placeholders": {
+    "error": {
+      "type": "String"
+    }
+  }
+},
+"providersNearby": "Prestataires à proximité",
+"clientsNearby": "Clients à proximité",
+"providersCategory": "Prestataires - Catégorie",
+"noProvidersFound": "Aucun prestataire trouvé dans cette zone",
+"noClientsFound": "Aucun client trouvé dans cette zone",
+"providersFound": "{count} prestataire(s) trouvé(s)",
+"clientsFound": "{count} client(s) trouvé(s)",
+"locationServicesNotAvailable": "Les services de localisation ne sont pas disponibles",
+"positionNotAvailable": "Position non disponible",
+"loadingDataError": "Erreur lors du chargement des données: {error}",
+"retry": "Réessayer",
+"servicesOffered": "Services proposés",
+"otherServices": "+{count} autres services",
+"viewProfile": "Voir le profil",
+"contact": "Contacter",
+"refresh": "Rafraîchir"
+
+}

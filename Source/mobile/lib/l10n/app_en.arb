@@ -1,0 +1,2043 @@
+{
+  "@@locale": "en",
+  
+  "searchProject": "Search for a project...",
+  "searchService": "Search for a service...",
+  "home": "Home",
+  "recent": "Recent",
+  "nearby": "Nearby",
+  "bestRated": "Best Rated",
+  "topRated": "Top Rated",
+  "map": "Map",
+  "view": "View",
+  "explore": "Explore",
+  "service": "Service",
+  "by": "By",
+  "open": "Open",
+  "closed": "Closed",
+  "onQuote": "On quote",
+  
+  "findBestProviders": "Find the best service providers",
+  "bookQualityServices": "Easily book quality services",
+  "discoverNewProjects": "Discover new projects",
+  "findClientsDevelop": "Find your next clients",
+  "findClientsDevelopBusiness": "Find your next clients",
+  "viewProjects": "View projects",
+  
+  "popularCategories": "Popular categories",
+  "bestServicesWeek": "Best services of the week",
+  "topServicesWeek": "Top services of the week",
+  "recentAnnouncements": "Recent announcements",
+  "bestReviews": "Best reviews",
+  "topReviews": "Top reviews",
+  "nearbyServices": "Near you",
+  "exploreAllServices": "Explore all services",
+  "viewAllCategories": "View all categories",
+  
+  "recentProjects": "Recent projects",
+  "nearbyProjects": "Nearby projects",
+  "viewAllProjects": "View all projects",
+  "yourStatistics": "Your statistics",
+  "completedServices": "Completed services",
+  "inProgress": "In progress",
+  "unreadMessages": "Unread messages",
+  "revenueThisMonth": "Revenue this month",
+  "offreEnCours" : "Pending Offers",
+  "averageRating": "Average rating",
+  "totalReviews": "Total reviews",
+  
+  "mostRecentProjects": "Most recent projects",
+  "bestProvidersByRating": "Best providers by rating",
+  "mostRecentAnnouncements": "Most recent announcements",
+  
+  "noCategoriesAvailableMoment": "No categories available at the moment",
+  "noPopularServicesMoment": "No popular services at the moment",
+  "noRecentAnnouncementsAvailable": "No recent announcements available",
+  "noReviewsAvailableMoment": "No reviews available at the moment",
+  "noServicesAvailableRegion": "No services available in your region",
+  "noRecentProjectsAvailable": "No recent projects available",
+  "noProjectsAvailableRegion": "No projects available in your region",
+  "noNewProjectsAvailable": "No new projects available",
+  "noWellRatedServicesMoment": "No well-rated services available at the moment",
+  "noNewAnnouncementsAvailable": "No new announcements available",
+  
+  "serviceInteriorRenovation": "Interior renovation",
+  "serviceEmergencyPlumbing": "Emergency plumbing",
+  "serviceElectricalInstallation": "Electrical installation",
+  "serviceFacadePainting": "Facade painting",
+  "serviceHomeCleaning": "Home cleaning",
+  "serviceGardeningMaintenance": "Gardening & Maintenance",
+  "serviceGardening": "Gardening & Maintenance",
+  "serviceConstruction": "Construction",
+  "serviceHomeHairdressing": "Home hairdressing",
+  "serviceMassage": "Massage",
+  "serviceAutoRepair": "Car repair",
+  "serviceCarRepair": "Car repair",
+  "serviceAccountingExpertise": "Accounting expertise",
+  "serviceAccounting": "Accounting expertise",
+  "serviceSportsCoaching": "Sports coaching",
+  
+  "webDevelopment": "web development",
+  "renovation": "renovation",
+  "graphicDesign": "graphic design",
+  "plumbing": "plumbing",
+  "electricity": "electricity",
+  "gardening": "gardening",
+  "cleaning": "cleaning",
+  "coaching": "coaching",
+  "projectTypeWebDev": "web development",
+  "projectTypeRenovation": "renovation",
+  "projectTypeGraphicDesign": "graphic design",
+  "projectTypePlumbing": "plumbing",
+  "projectTypeElectricity": "electricity",
+  "projectTypeGardening": "gardening",
+  "projectTypeCleaning": "cleaning",
+  "projectTypeCoaching": "coaching",
+  
+  "categoryIT": "IT",
+  "categoryHomeGarden": "Home & Garden",
+  "categoryProfessionalServices": "Professional Services",
+  "categoryCrafts": "Crafts",
+  "categoryWellness": "Wellness",
+  "categoryTransport": "Transport",
+  
+  "project": "Project",
+  "projectDetailedDescription": "Detailed project description requiring specialized skills",
+  "client": "Client",
+  
+  "menu": "Menu",
+  "login": "Log in",
+  "register": "Sign up",
+  "myProfile": "My profile",
+  "myServices": "My services",
+  "receivedRequests": "Received requests",
+  "myOffers": "My offers",
+  "messages": "Messages",
+  "myProjects": "My projects",
+  "quotes": "Quotes",
+  "myComplaints": "My complaints",
+  "myDisputes": "My disputes",
+  "notifications": "Notifications",
+  "notificationsComingSoon": "Notifications - Coming soon",
+  "settings": "Settings",
+  "helpAndFAQ": "Help & FAQ",
+  "logout": "Log out",
+  "language": "Language",
+  "cancel": "Cancel",
+  "provider": "Provider",
+  "client": "Client",
+  "profile": "Profile",
+  "enabled": "Enabled",
+  "disabled": "Disabled",
+  "emailNotifications": "Email notifications",
+  "pushNotifications": "Push notifications",
+  "preferences": "Preferences",
+  "darkMode": "Dark mode",
+  "location": "Location",
+  "manageLocationPreferences": "Manage your location preferences",
+  "locationSettingsComingSoon": "Location settings - Coming soon",
+  "supportAndHelp": "Support and Help",
+  "frequentlyAskedQuestions": "Frequently asked questions",
+  "contactUs": "Contact us",
+  "customerSupportAssistance": "Customer support and assistance",
+  "customerSupportComingSoon": "Customer support - Coming soon",
+  "giveFeedback": "Give feedback",
+  "helpUsImproveApp": "Help us improve the app",
+  "feedbackComingSoon": "Feedback - Coming soon",
+  "legal": "Legal",
+  "privacyPolicy": "Privacy policy",
+  "termsOfService": "Terms of service",
+  "about": "About",
+  "version": "Version {version}",
+  "@version": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "appName": "Teyago Services",
+  "appDescription": "Platform connecting clients and service providers.",
+  "account": "Account",
+  "authentication": "Authentication",
+  "loginToAccessAllFeatures": "Log in to access all features",
+  "confirmLogout": "Are you sure you want to log out?",
+  "deleteAccount": "Delete account",
+  "deleteAccountWarning": "This action is irreversible. All your data will be permanently deleted.",
+  "deleteAccountToImplement": "Account deletion - To implement",
+  "delete": "Delete",
+  "projects": "Projects",
+  "loginTitle": "Log in",
+  "email": "Email",
+  "emailHint": "Your email address",
+  "password": "Password",
+  "passwordHint": "Your password",
+  "pleaseEnterEmail": "Please enter your email",
+  "pleaseEnterValidEmail": "Please enter a valid email",
+  "pleaseEnterPassword": "Please enter your password",
+  "forgotPassword": "Forgot password?",
+  "loginButton": "Log in",
+  "loginFailedCheckCredentials": "Login failed. Check your credentials.",
+  "connectionError": "Connection error",
+  "orLoginWithSocial": "Or log in with a social account",
+  "dontHaveAccount": "Don't have an account?",
+  "signUp": "Sign up",
+  "signUpChooseProfile": "Sign up by choosing your profile",
+  "clientProfile": "CLIENT",
+  "providerProfile": "PROVIDER",
+  "alreadyHaveAccount": "Already have an account?",
+  "loginAction": "Log in",
+  "clientDescription": "I have a project to realize",
+  "providerDescription": "I offer my services",
+  "lastName": "Last name",
+  "lastNameHint": "Your last name",
+  "pleaseEnterLastName": "Please enter your last name",
+  "username": "Username",
+  "usernameHint": "Your username",
+  "pleaseEnterUsername": "Please enter your username",
+  "phoneNumber": "Phone number",
+  "phoneNumberHint": "Your phone number",
+  "pleaseEnterPhoneNumber": "Please enter your phone number",
+  "alreadyHaveAccountQuestion": "Already have an account?",
+  "signUpButton": "SIGN UP",
+  "nextButton": "NEXT",
+  "registrationError": "Registration error",
+  "forgotPasswordTitle": "Forgot password",
+  "forgotPasswordDescription": "Please enter your email address. You will receive a code to create a new password via email.",
+  "sendButton": "SEND",
+  "resetError": "Reset error",
+   "newPasswordTitle": "New password",
+  "createNewPassword": "Create new password",
+  "newPasswordDescription": "Your new password must be different from previously used passwords.",
+  "newPassword": "New password",
+  "confirmPassword": "Confirm password",
+  "pleaseConfirmPassword": "Please confirm password",
+  "passwordsDoNotMatch": "Passwords do not match",
+  "passwordNotStrongEnough": "Your password is not strong enough",
+  "passwordResetSuccess": "Password reset successfully",
+  "resetPasswordButton": "RESET PASSWORD",
+  "weakPassword": "Weak",
+  "mediumPassword": "Medium",
+  "strongPassword": "Strong",
+  "atLeast8Characters": "At least 8 characters",
+  "atLeastOneUppercase": "At least one uppercase letter",
+  "atLeastOneLowercase": "At least one lowercase letter",
+  "atLeastOneDigit": "At least one digit",
+  "atLeastOneSpecialChar": "At least one special character",
+  "editProfile": "Edit profile",
+  "changePhoto": "Change photo",
+  "companyName": "Company name",
+  "firstName": "First name",
+  "lastName": "Last name",
+  "phone": "Phone",
+  "address": "Address",
+  "bio": "Bio",
+  "bioHint": "Tell us a little about yourself...",
+  "saveButton": "Save",
+  "profileUpdatedSuccessfully": "Profile updated successfully",
+  "updateError": "Update error",
+  "noLoggedInUser": "No logged in user",
+  "error": "Error",
+  "pleaseEnterFirstName": "Please enter your first name",
+  "myProfile": "My profile",
+  "onlineOneMinuteAgo": "Online • one minute ago",
+  "locationLabel": "Location",
+  "defaultLocation": "Cotonou, Littoral, Benin",
+  "memberSince": "Member since",
+  "myServices": "My services",
+  "viewAll": "View all",
+  "noServiceAdded": "No service added",
+  "createFirstService": "Create your first service",
+  "noProjectCreated": "No project created",
+  "createFirstProject": "Create your first project",
+  "completed": "Completed",
+  "offersCount": "{count, plural, =0{0 offers} =1{1 offer} other{{count} offers}}",
+  "@offersCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "messaging": "Messaging",
+  "searchMessage": "Search for a message...",
+  "allMessages": "All messages",
+  "noConversations": "No conversations",
+  "noResultsFor": "No results for \"{query}\"",
+  "@noResultsFor": {
+    "placeholders": {
+      "query": {
+        "type": "String"
+      }
+    }
+  },
+  "startConversation": "Start a conversation...",
+  "yesterday": "Yesterday",
+  "online": "Online",
+  "noMessagesStartConversation": "No messages. Start the conversation!",
+  "today": "Today",
+  "yourMessage": "Your message...",
+  "searchForServices": "Search for services...",
+  "allServices": "All services",
+  "noCategoriesAvailable": "No categories available",
+  "availableProjects": "Available Projects",
+  "findBestProjects": "Find the best projects",
+  "growBusinessQualityClients": "Grow your business with quality clients",
+  "explore": "Explore",
+  "yourStatistics": "Your statistics",
+  "completedServices": "Completed\nServices",
+  "inProgress": "In Progress",
+  "messages": "Messages",
+  "monthlyEarnings": "Monthly Earnings",
+  "averageRating": "Average Rating",
+  "reviews": "Reviews",
+  "searchProjects": "Search Projects",
+  "searchProjectsPlaceholder": "Search for projects...",
+  "noProjectsAvailable": "No projects available",
+  "comeBackLaterForNewProjects": "Come back later to discover new projects",
+  "projectRemovedFromFavorites": "Project removed from favorites",
+  "projectAddedToFavorites": "Project added to favorites",
+  "error": "Error: ",
+  "chooseYourDomains": "Choose Your Domains",
+  "expertiseDomains": "Expertise Domains",
+  "selectUpToCategoriesDescription": "Please select up to {maxCategories} categories where you offer your services",
+  "@selectUpToCategoriesDescription": {
+    "placeholders": {
+      "maxCategories": {
+        "type": "int"
+      }
+    }
+  },
+  "selectedCategories": "Selected: {selected}/{max}",
+  "@selectedCategories": {
+    "placeholders": {
+      "selected": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "noCategoriesAvailable": "No categories available",
+  "finishRegistration": "FINISH REGISTRATION",
+  "maxCategoriesSelectionLimit": "You can select a maximum of {max} categories",
+  "@maxCategoriesSelectionLimit": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "selectAtLeastOneCategory": "Please select at least one category",
+  "registrationError": "Registration error",
+  "errorMessage": "Error: {error}",
+  "@errorMessage": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "filter": "Filter",
+  "rating": "Rating",
+  "type": "Type",
+  "company": "Company",
+  "freelance": "Freelance",
+  "location": "Location",
+  "selectLocation": "Select a location",
+  "back": "Back",
+  "apply": "Apply",
+  
+  "makeOffer": "Make an Offer",
+  "projectToHandle": "Project to Handle",
+  "pricing": "Pricing",
+  "proposedPrice": "Proposed Price (AOA) *",
+  "allInclusivePrice": "Your all-inclusive price",
+  "priceRequired": "Price is required",
+  "enterValidPrice": "Please enter a valid price",
+  "priceIncludesAllCosts": "This price should include all your costs. You can negotiate with the client later.",
+  "deliveryTime": "Delivery Time (in days)",
+  "deliveryTimeInDays": "Delivery time in days *",
+  "daysToCompleteProject": "Number of days to complete the project",
+  "deliveryTimeRequired": "Delivery time is required",
+  "enterValidDeliveryTime": "Please enter a valid delivery time",
+  "accompanimentMessage": "Cover Message",
+  "detailedProposal": "Your detailed proposal *",
+  "explainYourApproach": "Explain your approach, skills, references...",
+  "messageRequired": "Message is required",
+  "messageMinLength": "Message must contain at least 50 characters",
+  "optionsAndWarranties": "Options and Warranties",
+  "materialsIncluded": "Materials Included",
+  "priceIncludesMaterials": "Price includes necessary materials",
+  "travelCostsIncluded": "Travel Costs Included",
+  "noAdditionalTravelCosts": "No additional travel costs",
+  "warrantyMonths": "Warranty (months)",
+  "attractiveOfferTips": "Tips for an attractive offer",
+  "offerTipsContent": "• Be precise in your description\n• Show your understanding of the project\n• Highlight your key skills\n• Propose a competitive but fair price\n• Respect the requested deadlines",
+  "sendMyOffer": "Send My Offer",
+  "offerSentSuccessfully": "Offer sent successfully!",
+  "errorSendingOffer": "Error sending offer",
+  "alreadyMadeOfferForProject": "You have already made an offer for this project",
+  "projectNoLongerAcceptsOffers": "This project no longer accepts offers",
+  "days": "days",
+  "months": "months",
+  "fcfa": "AOA",
+  "best": "Best",
+  "nearbyProjectsTab": "Nearby Projects",
+  "nearbyServicesTab": "Nearby Services",
+
+
+  "providerProfile": "Provider Profile",
+  "reportProblem": "Report a Problem",
+  "requestQuote": "Request Quote", 
+  "presentation": "Presentation",
+  "evaluations": "Reviews",
+  "gallery": "Gallery",
+  "about": "About",
+  "servicesOffered": "Services Offered",
+  "availableOptions": "Available Options",
+  "verifiedEvaluations": "Verified Reviews",
+  "writeReview": "Write a Review",
+  "noReviewsForService": "No reviews for this service",
+  "noImagesAvailable": "No images available",
+  
+
+  "price": "Price",
+  "onQuotePrice": "On quote",
+  "fixedPrice": "Fixed price",
+  "hourlyPrice": "Hourly rate",
+  "dailyPrice": "Daily rate", 
+  "negotiablePrice": "Negotiable price",
+  "reviews": "reviews",
+  
+
+  "requestQuoteFor": "Request quote for \"{serviceTitle}\"",
+  "@requestQuoteFor": {
+    "placeholders": {
+      "serviceTitle": {
+        "type": "String"
+      }
+    }
+  },
+  "requestSubject": "Request Subject",
+  "requestSubjectHint": "Ex: Complete renovation of my bathroom",
+  "yourBudgetOptional": "Your budget (optional)",
+  "budgetHint": "Ex: 500000",
+  "yourRequest": "Your Request",
+  "requestDescriptionHint": "Describe your project, needs and expectations...",
+  "send": "Send",
+  
+
+  "enterRequestSubject": "Please enter a subject for your request",
+  "describeYourRequest": "Please describe your request",
+  "quoteRequestSentSuccess": "Quote request sent successfully",
+  "errorSendingQuoteRequest": "Error sending quote request",
+  
+
+  "whatIsYourRating": "What is your rating?",
+  "avisHintext" : "Ex: Excellent service, very professional",
+  "titleAvis" : "Opinion title",
+  "shareYourOpinion": "Feel free to share your opinion\nabout the service",
+  "yourReview": "Your review",
+  "addPhotos": "Add photos",
+  "sendReview": "SEND REVIEW",
+  "pleaseGiveRating": "Please give a rating",
+  "pleaseWriteComment": "Please write a comment",
+  "reviewSentSuccess": "Review sent successfully",
+  "errorSendingReview": "Error sending review", 
+  "addImageFeatureNotImplemented": "Add image feature not yet implemented",
+
+  "servicesSearchTitle": "Services: \"{query}\"",
+  "@servicesSearchTitle": {
+    "placeholders": {
+      "query": {
+        "type": "String"
+      }
+    }
+  },
+  "projectsSearchTitle": "Projects: \"{query}\"",
+  "@projectsSearchTitle": {
+    "placeholders": {
+      "query": {
+        "type": "String"
+      }
+    }
+  },
+  "searchInProgress": "Search in progress...",
+  "retry": "Retry",
+  "newSearch": "New search",
+  
+  "searchError": "Search error",
+  "noServiceFound": "No service found for \"{query}\"",
+  "@noServiceFound": {
+    "placeholders": {
+      "query": {
+        "type": "String"
+      }
+    }
+  },
+  "noProjectFound": "No project found for \"{query}\"",
+  "@noProjectFound": {
+    "placeholders": {
+      "query": {
+        "type": "String"
+      }
+    }
+  },
+  
+  "resultFound": "{count} result found",
+  "@resultFound": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "resultsFound": "{count} results found",
+  "@resultsFound": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  
+  "serviceWithoutName": "Service without name",
+  "projectWithoutName": "Project without name",
+  "unknownClient": "Unknown client",
+  "onQuotePrice": "On quote",
+
+  "myProjects": "My Projects",
+  "addProject": "Add Project",
+  "addProjectTooltip": "Add a project",
+  "createProject": "Create Project",
+  
+  "all": "All",
+  "allProjects": "All",
+  "openProjects": "Open",
+  "inProgressProjects": "In Progress", 
+  "completedProjects": "Completed",
+  
+  "sessionExpired": "Session Expired",
+  "sessionExpiredMessage": "Your session has expired. Please log in again to access your projects.",
+  "cancel": "Cancel",
+  "reconnect": "Reconnect",
+  "errorLoading": "Loading Error",
+  "loadingError": "Error loading projects: {error}",
+  "@loadingError": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "retryAction": "Retry",
+  "retry": "Retry",
+  
+  "noProjectsInCategory": "No projects in this category",
+  "noProjectsYet": "You don't have any projects yet",
+  "createFirstProject": "Create your first project to get started",
+  
+  "statusOpen": "Open",
+  "statusInProgress": "In Progress",
+  "statusCompleted": "Completed", 
+  "statusClosed": "Closed",
+  "statusPaused": "Paused",
+  "statusCancelled": "Cancelled",
+  
+  "views": "views",
+  "offers": "offers",
+  "viewsCount": "{count} views",
+  "@viewsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "offersCount": "{count} offers",
+  "@offersCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  
+  "view": "View",
+  "close": "Close",
+  "delete": "Delete",
+  "closeProject": "Close Project",
+  "deleteProject": "Delete Project", 
+  "closeProjectConfirm": "Are you sure you want to close this project? Providers will no longer be able to submit offers.",
+  "deleteProjectConfirm": "Are you sure you want to delete this project? This action is irreversible.",
+  "confirm": "Confirm",
+  
+  "projectClosedSuccess": "Project closed successfully",
+  "projectDeletedSuccess": "Project deleted successfully", 
+  "projectCreatedSuccess": "Project created successfully",
+  
+  "errorMessage": "Error: {message}",
+  "@errorMessage": {
+    "placeholders": {
+      "message": {
+        "type": "String"
+      }
+    }
+  },
+  "unauthorizedError": "Unauthorized. Please log in again.",
+  "networkError": "Network error. Check your connection.",
+  "serverError": "Server error. Try again later.",
+  "postProject": "Post a Project",
+  "publish": "Publish",
+  "receiveQuotesDetail": "Receive at least 18 quotes by detailing your project",
+  
+  "basicInformation": "Basic Information",
+  "category": "Category",
+  "budget": "Budget",
+  "location": "Location",
+  "timingUrgency": "Timing & Urgency",
+  "requiredSkills": "Required Skills",
+  "attachments": "Attachments (optional)",
+  "contactPreferences": "Contact Preferences",
+  
+  "projectTitle": "Project Title *",
+  "projectTitleHint": "Ex: Creating an e-commerce website",
+  "detailedDescription": "Detailed Description *",
+  "detailedDescriptionHint": "Describe precisely your needs, expectations...",
+  "titleRequired": "Title is required",
+  "titleMinLength": "Title must contain at least 10 characters",
+  "descriptionRequired": "Description is required",
+  "descriptionMinLength": "Description must contain at least 50 characters",
+  
+  "chooseCategory": "Choose a category *",
+  "chooseCategoryValidation": "Please choose a category",
+  
+  "approximateBudget": "Approximate Budget *",
+  "lessThan500": "Less than 500 AOA",
+  "between500And1000": "500 to 1000 AOA",
+  "between1000And10000": "1000 to 10,000 AOA",
+  "moreThan10000": "10,000 AOA and more",
+  "requestQuote": "Request quote",
+  "maxBudget": "Max Budget (AOA)",
+  "budgetTip": "99% of clients find a freelancer within their budget",
+  
+  "interventionLocation": "Intervention Location *",
+  "locationHint": "Ex: Luanda, Benguela, Huambo...",
+  "locationRequired": "Location is required",
+  "remoteWorkPossible": "Remote work possible",
+  "remoteWorkDescription": "Provider can work remotely",
+  
+  "projectUrgency": "Project Urgency *",
+  "notUrgent": "Not urgent",
+  "moderatelyUrgent": "Moderately urgent",
+  "urgent": "Urgent",
+  "veryUrgent": "Very urgent",
+  "desiredDeadline": "Desired deadline (optional)",
+  "chooseDate": "Choose a date",
+  
+  "addSkill": "Add a skill",
+  "skillHint": "Ex: PHP, Graphic design...",
+  "add": "Add",
+  "noSkillsAdded": "No skills added. Skills help providers better understand your needs.",
+  
+  "attachmentsDescription": "Add documents to better explain your project (specifications, mockups, etc.)",
+  "file1": "File 1",
+  "file2": "File 2",
+  "file3": "File 3", 
+  "change": "Change",
+  "choose": "Choose",
+  "fileSelectionError": "File selection error: {error}",
+  "@fileSelectionError": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  
+  "platformPrivateMessaging": "Platform private messaging",
+  "recommendedForSecurity": "Recommended for security",
+  "showEmailAddress": "Show my email address",
+  "emailVisibleToProviders": "(will be displayed to providers)",
+  "showPhoneNumber": "Show my phone number",
+  "phoneVisibleToProviders": "(will be displayed to providers)",
+  
+  "projectPublishedSuccess": "Project published successfully!",
+  "publishingError": "Publishing error: {error}",
+  "@publishingError": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "pleaseEnterPrice": "Please enter a price",
+  "pleaseEnterDeliveryTime": "Please enter a delivery time",
+  "pleaseEnterMessage": "Please enter a message",
+  "messageMinLength50": "Message must contain at least 50 characters",
+  "pleaseEnterValidPrice": "Please enter a valid price",
+  "pleaseEnterValidDeliveryTime": "Please enter a valid delivery time",
+  "errorTitle": "Error",
+  "ok": "OK",
+  "offerSendingError": "Error sending offer",
+  "alreadyMadeOfferProject": "You have already made an offer for this project",
+  "projectNoLongerAcceptsOffers": "This project no longer accepts offers",
+  "addedToFavorites": "Added to favorites",
+  "removedFromFavorites": "Removed from favorites",
+  "discoverProject": "Discover this project: {title} - {description}",
+  "@discoverProject": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      },
+      "description": {
+        "type": "String"
+      }
+    }
+  },
+  "cannotOpenFile": "Cannot open file",
+  "makeOffer": "Make an offer",
+  "proposedPrice": "Proposed price",
+  "messageForClient": "Message for client",
+  "sendingInProgress": "Sending in progress...",
+  "projectDescription": "Project description",
+  "requiredSkills": "Required skills",
+  "views": "views",
+  "offers": "offers",
+  "attachments": "Attachments",
+  "offersTab": "Offers ({count})",
+  "@offersTab": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "activity": "Activity",
+  "noOffersReceived": "No offers received",
+  "providersCanSendOffers": "Providers can send offers for this project",
+  "projectActivityToImplement": "Project activity (to implement)",
+  "sendOffer": "Send offer",
+  "urgent": "Urgent",
+  "moderate": "Moderate",
+  "notRushed": "Not rushed",
+  "genericClientType": "Private client",
+  "genericReviewTitle": "Customer review", 
+  "recently": "Recently",
+  "serviceNotAvailable": "Service not available",
+  "daysAgo": "{count} day{count, plural, =1{} other{s}} ago",
+  "@daysAgo": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hoursAgo": "{count}h ago",
+  "@hoursAgo": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "monthsAgo": "{count} month{count, plural, =1{} other{s}} ago",
+  "@monthsAgo": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "myOffers": "My offers",
+  "allOffers": "All",
+  "pendingOffers": "Pending",
+  "acceptedOffers": "Accepted",
+  "rejectedOffers": "Rejected",
+  "withdrawnOffers": "Withdrawn",
+  "noOffersFound": "No offers found",
+  "yourSubmittedOffers": "Your submitted offers will appear here",
+  "browseProjects": "Browse projects",
+  "backButton": "Back",
+  "projectUntitled": "Untitled project",
+  "proposedPrice": "Proposed price",
+  "days": "days",
+  "message": "Message",
+  "materialsIncluded": "Materials included",
+  "travelCostsIncluded": "Travel costs included",
+  "warranty": "Warranty",
+  "months": "months",
+  "viewProject": "View project",
+  "withdrawOffer": "Withdraw",
+  "withdrawOfferTitle": "Withdraw offer",
+  "withdrawOfferConfirm": "Are you sure you want to withdraw this offer? This action is irreversible.",
+  "cancel": "Cancel",
+  "withdraw": "Withdraw",
+  "offerWithdrawnSuccess": "Offer withdrawn successfully",
+  "error": "Error",
+  "missingOfferId": "Missing offer ID",
+  "pending": "Pending",
+  "accepted": "Accepted",
+  "rejected": "Rejected",
+  "withdrawn": "Withdrawn",
+  "unknown": "Unknown",
+  "timeAgo": "ago",
+  "daysAgo": "{count} day{count, plural, =1{} other{s}} ago",
+  "@daysAgo": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hoursAgo": "{count}h ago",
+  "@hoursAgo": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "justNow": "Just now",
+  "project": "Project",
+  "createComplaint": "Create Complaint",
+  "reportProblem": "Report Problem",
+  "complaintAgainstClient": "Complaint Against Client",
+  "reportProblemTitle": "Problem Report",
+
+  "complaintDescription": "Use this form to report a problem with a client. Our team will review your complaint.",
+  "reportProblemDescription": "Report a problem with a provider. Our moderation team will review your request.",
+
+  "step1SelectProvider": "Step 1: Select the concerned provider",
+  "step2SelectService": "Step 2: Concerned service (optional)",
+  "step1ClientInfo": "Step 1: Client information",
+  "step2ComplaintNature": "Step 2: Nature of complaint",
+  "step3ProblemNature": "Step 3: Nature of problem",
+  "step3ComplaintDetails": "Step 3: Complaint details",
+  "step4DisputeDetails": "Step 4: Dispute details",
+
+  "concernedProvider": "Concerned provider",
+  "concernedServiceOptional": "Concerned service (optional)",
+  "clientNameOrEmail": "Client name or email",
+  "clientNameOrEmailHint": "Ex: John Doe or john.doe@email.com",
+  "selectReason": "Select reason",
+  "complaintTitle": "Complaint title",
+  "disputeTitle": "Dispute title",
+  "describeClientProblem": "Describe the client's problematic behavior...",
+  "describeProviderProblem": "Describe the problem encountered with the provider...",
+
+  "serviceNotAsDescribed": "Service not as described",
+  "significantDelay": "Significant execution delay",
+  "poorQualityWork": "Poor quality work",
+  "incorrectBilling": "Incorrect or unjustified billing",
+  "unprofessionalBehavior": "Rude or unprofessional behavior",
+  "conditionsNotRespected": "Agreed conditions not respected",
+  "providerUnreachable": "Provider unreachable",
+  "otherProblem": "Other problem",
+
+  "clientNotResponding": "Client not responding to messages",
+  "lateOrRefusedPayment": "Late or refused payment",
+  "excessiveDemands": "Excessive demands outside contract",
+  "disrespectfulBehavior": "Disrespectful behavior",
+  "abusiveContractCancellation": "Abusive contract cancellation",
+  "falseAccusations": "False accusations",
+  "otherClientProblem": "Other client problem",
+
+  "noProvidersAvailable": "No providers available. Please try again.",
+  "noServicesFoundForProvider": "No services found for this provider",
+  "noSpecificService": "No specific service",
+
+  "pleaseSelectProvider": "Please select a provider",
+  "pleaseProvideClientInfo": "Please provide client information",
+  "pleaseSelectReason": "Please select a reason",
+  "pleaseEnterTitle": "Please enter a title",
+  "titleMinLength": "Title must contain at least 10 characters",
+  "pleaseDescribeProblem": "Please describe the problem",
+  "descriptionMinLength": "Description must contain at least 20 characters",
+
+  "complaintCreatedSuccessfully": "Complaint created successfully",
+  "disputeCreatedSuccessfully": "Dispute created successfully",
+  "errorCreating": "Error during creation",
+  "errorLoadingServices": "Error loading services:",
+  "creationInProgress": "Creation in progress...",
+  "createComplaint": "Create Complaint",
+  "createDispute": "Create Dispute",
+  "detailedDescription": "Detailed description",
+  "myComplaints": "My Complaints",
+  "myDisputes": "My Disputes",
+  "newComplaint": "New Complaint",
+  "newDispute": "New Dispute",
+
+  "summary": "Summary",
+  "openComplaints": "Open Complaints",
+  "openDisputes": "Open Disputes",
+  "inProcessing": "In Processing",
+  "underReview": "Under Review",
+  "resolvedComplaints": "Resolved",
+  "resolvedDisputes": "Resolved",
+
+  "complaintsCenter": "Complaints Center",
+  "disputesCenter": "Disputes Center",
+  "manageComplaintsDescription": "Manage your complaints against clients and track their processing.",
+  "reportProblemsDescription": "Report problems with providers and track their resolution.",
+
+  "statistics": "Statistics",
+  "total": "Total",
+  "openFeminine": "Open",
+  "openMasculine": "Open",
+  "resolvedFeminine": "Resolved",
+  "resolvedMasculine": "Resolved",
+  "closedFeminine": "Closed",
+  "closedMasculine": "Closed",
+
+  "recentComplaints": "Recent Complaints",
+  "recentDisputes": "Recent Disputes",
+
+  "client": "Client",
+  "provider": "Provider",
+
+  "noComplaints": "No Complaints",
+  "noDisputes": "No Disputes",
+  "noComplaintsDescription": "You haven't created any complaints yet.",
+  "noDisputesDescription": "You haven't reported any problems yet.",
+
+  "cannotOpenDispute": "Cannot open this dispute",
+  "unknown": "Unknown",
+  "quoteRequests": "Quote Requests",
+  
+  "pending": "Pending",
+  "accepted": "Accepted",
+  "completed": "Completed",
+  "rejected": "Rejected",
+  
+  "noPendingRequests": "No pending requests",
+  "noAcceptedRequests": "No accepted requests",
+  "noCompletedRequests": "No completed requests",
+  "noRequests": "No requests",
+  
+  "client": "Client",
+  "budget": "Budget",
+  "date": "Date",
+  "description": "Description",
+  "notSpecified": "Not specified",
+  "unknown": "Unknown",
+  
+  "accept": "Accept",
+  "reject": "Reject",
+  "markAsCompleted": "Mark as completed",
+  
+  "requestDetails": "Request Details",
+  "requestSubject": "Request Subject",
+  
+  "statusUpdatedSuccessfully": "Status updated successfully",
+  "errorUpdatingStatus": "Error updating status",
+  "error": "Error:",
+  "noServicesAvailable": "No services available in this category",
+  "tryAnotherCategory": "Come back later or try another category", 
+  "filters": "Filters",
+  "allServices": "All",
+  "searchServices": "Search services",
+  "servicesInCategory": "Services - {categoryName}",
+  "projectInformation": "Project Information",
+  "remoteWork": "Remote Work",
+  "possible": "Possible",
+  "urgency": "Urgency", 
+  "normal": "Normal",
+  "location": "Location",
+  "views": "Views",
+  "offers": "Offers",
+  "budget": "Budget",
+  "description": "Description",
+  "requiredSkills": "Required Skills",
+  "attachments": "Attachments",
+  "open": "Open",
+  "messageForClient": "Message for Client",
+  "materialsIncluded": "Materials Included",
+  "travelCostsIncluded": "Travel Costs Included",
+  "sendMyOffer": "Send My Offer",
+  "sendingInProgress": "Sending...",
+  "pleaseEnterPrice": "Please enter a price",
+  "pleaseEnterDeliveryTime": "Please enter delivery time",
+  "pleaseEnterMessage": "Please enter a message",
+  "messageMinLength50": "Message must be at least 50 characters",
+  "pleaseEnterValidPrice": "Please enter a valid price",
+  "pleaseEnterValidDeliveryTime": "Please enter a valid delivery time",
+  "offerSentSuccessfully": "Offer sent successfully",
+  "offerSendingError": "Error sending offer",
+  "alreadyMadeOfferProject": "You have already made an offer for this project",
+  "projectNoLongerAcceptsOffers": "This project no longer accepts offers",
+  "errorTitle": "Error",
+  "ok": "OK",
+  "addedToFavorites": "Added to favorites",
+  "removedFromFavorites": "Removed from favorites",
+  "cannotOpenFile": "Cannot open file",
+  "makeOffer": "Make an Offer",
+  "proposedPrice": "Proposed Price (AOA)",
+  "noOffersReceived": "No offers received yet",
+  "providersCanSendOffers": "Service providers can send offers for this project",
+  "projectActivityToImplement": "Project activity to be implemented",
+  "sendOffer": "Send Offer",
+  "urgent": "Urgent",
+  "moderate": "Moderate", 
+  "notRushed": "Not Rushed",
+  "offersTab": "Offers ({count})",
+  "@offersTab": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "activity": "Activity",
+  "discoverProject": "Discover this project on Teyago: {title} - {description}",
+  "@discoverProject": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      },
+      "description": {
+        "type": "String"
+      }
+    }
+  },
+  "monthsAgo": "months ago",
+  "daysAgo": "days ago", 
+  "hoursAgo": "hours ago",
+  "recently": "Recently",
+  "viewServices": "View services",
+  "viewOnMap": "View on map", 
+  "providersFound": "providers found",
+  "applyFilters": "Apply filters",
+  "businessType": "Business type",
+  "minimumRating": "Minimum rating",
+  "searchRadius": "Search radius",
+  "reset": "Reset",
+  "yourPosition": "Your position",
+  "locationPermissionDenied": "Location permission denied",
+  "@locationPermissionDenied": {
+    "description": "Message displayed when location permission is denied"
+  },
+  
+  "locationEnabled": "Location enabled",
+  "@locationEnabled": {
+    "description": "Message displayed when location is enabled"
+  },
+  
+  "searchingYourPosition": "Searching for your position...",
+  "@searchingYourPosition": {
+    "description": "Message displayed while searching for position"
+  },
+  
+  "locationPermission": "Location Permission",
+  "@locationPermission": {
+    "description": "Title of the permission dialog"
+  },
+  
+  "locationPermissionDialogContent": "Access to your location is required to display nearby service providers. You can enable this permission in the app settings.",
+  "@locationPermissionDialogContent": {
+    "description": "Content of the location permission dialog"
+  },
+  
+  "cancel": "Cancel",
+  "@cancel": {
+    "description": "Cancel button"
+  },
+  
+  "settings": "Settings",
+  "@settings": {
+    "description": "Button to go to settings"
+  },
+  
+  "locationNotAvailable": "Location not available",
+  "@locationNotAvailable": {
+    "description": "Message when location is not available"
+  },
+  
+  "enableLocationServices": "Enable location services",
+  "@enableLocationServices": {
+    "description": "Message to enable location"
+  },
+  
+  "locationRequired": "Location Required",
+  "@locationRequired": {
+    "description": "Title indicating location is required"
+  },
+  
+  "locationRequiredMessage": "This feature requires access to your location to work properly.",
+  "@locationRequiredMessage": {
+    "description": "Message explaining why location is required"
+  },
+  
+  "retryLocation": "Retry",
+  "@retryLocation": {
+    "description": "Button to retry getting location"
+  },
+  
+  "currentLocation": "Current location",
+  "@currentLocation": {
+    "description": "Label for current location"
+  },
+  
+  "nearbyProviders": "Nearby providers",
+  "@nearbyProviders": {
+    "description": "Title for nearby providers"
+  },
+  "deleteConversation": "Delete conversation",
+  "@deleteConversation": {
+    "description": "Option to delete a conversation"
+  },
+  
+  "muteConversation": "Mute conversation",
+  "@muteConversation": {
+    "description": "Option to mute a conversation"
+  },
+  
+  "conversationInfo": "Conversation info",
+  "@conversationInfo": {
+    "description": "Option to view conversation information"
+  },
+  
+  "typeMessage": "Type a message...",
+  "@typeMessage": {
+    "description": "Placeholder text in message input field"
+  },
+  
+  "noMessagesYet": "No messages yet",
+  "@noMessagesYet": {
+    "description": "Message displayed when there are no messages yet"
+  },
+  
+  "messageSendError": "Failed to send message",
+  "@messageSendError": {
+    "description": "Error message when sending a message fails"
+  },
+  
+  "sendMessage": "Send message",
+  "@sendMessage": {
+    "description": "Button to send a message"
+  },
+  
+  "messageDelivered": "Message delivered",
+  "@messageDelivered": {
+    "description": "Message delivered status"
+  },
+  
+  "messageRead": "Message read",
+  "@messageRead": {
+    "description": "Message read status"
+  },
+  
+  "today": "Today",
+  "@today": {
+    "description": "Label for today"
+  },
+  
+  "yesterday": "Yesterday",
+  "@yesterday": {
+    "description": "Label for yesterday"
+  },
+  
+  "online": "Online",
+  "@online": {
+    "description": "Online status"
+  },
+  
+  "offline": "Offline",
+  "@offline": {
+    "description": "Offline status"
+  },
+  
+  "typing": "Typing...",
+  "@typing": {
+    "description": "Typing indicator"
+  },
+  
+  "lastSeen": "Last seen",
+  "@lastSeen": {
+    "description": "Last seen status"
+  },
+  
+  "deleteMessage": "Delete message",
+  "@deleteMessage": {
+    "description": "Option to delete a message"
+  },
+  
+  "copyMessage": "Copy message",
+  "@copyMessage": {
+    "description": "Option to copy a message"
+  },
+  
+  "replyToMessage": "Reply to message",
+  "@replyToMessage": {
+    "description": "Option to reply to a message"
+  },
+  
+  "messageOptions": "Message options",
+  "@messageOptions": {
+    "description": "Title for message options menu"
+  },
+  
+  "conversationOptions": "Conversation options",
+  "@conversationOptions": {
+    "description": "Title for conversation options menu"
+  },
+  
+  "startConversation": "Start conversation",
+  "@startConversation": {
+    "description": "Button to start a conversation"
+  },
+  
+  "newMessage": "New message",
+  "@newMessage": {
+    "description": "Title for a new message"
+  },
+  
+  "searchConversations": "Search conversations",
+  "@searchConversations": {
+    "description": "Search in conversations"
+  },
+  
+  "noConversations": "No conversations",
+  "@noConversations": {
+    "description": "Message when there are no conversations"
+  },
+  
+  "startFirstConversation": "Start your first conversation by contacting a service provider",
+  "@startFirstConversation": {
+    "description": "Encouragement message for first conversation"
+  },
+  "projectDetails": "Project details",
+  "remoteOk": "Remote OK", 
+  "loggedOutSuccessfully": "You have been logged out successfully",
+  "sessionExpired": "Your session has expired. Please log in again.",
+  "verified": "Verified",
+  "overview": "Overview",
+  "services": "Services",
+  "reviews": "Reviews",
+  "description": "Description",
+  "contactInformation": "Contact Information",
+  "phone": "Phone",
+  "email": "Email",
+  "address": "Address",
+  "statistics": "Statistics",
+  "completedJobs": "Jobs",
+  "reviewsCount": "Reviews",
+  "experienceYears": "Years",
+  "servicesOffered": "Services Offered",
+  "noServicesListed": "No services listed",
+  "clientReviews": "Client Reviews",
+  "loadingReviews": "Loading reviews...",
+  "detailedReviewsWillBeShown": "Detailed reviews will be shown here",
+  "call": "Call",
+  "message": "Message",
+  "startingFrom": "Starting from",
+  "contactProvider": "Contact Provider",
+  "viewProfile": "View Profile",
+  "noContactInfo": "No contact information available",
+  "noDescriptionAvailable": "No description available",
+  "trustScore": "Trust Score",
+  "featured": "Featured",
+  "companyType": "Company Type",
+  "individual": "Individual",
+  "company": "Company",
+  "freelance": "Freelance",
+  "unknown": "Unknown",
+  "notAvailable": "Not Available",
+
+  "profileVerification": "Profile Verification",
+  "phoneVerification": "Phone Verification",
+  "phoneNotVerified": "Phone not verified",
+  "phoneVerified": "Phone verified", 
+  "profileNotVerified": "Profile not verified",
+  "profileVerified": "Profile verified",
+  "verificationInProgress": "Verification in progress",
+  "verificationRejected": "Verification rejected",
+  "verificationRequired": "Verification required",
+  
+  "verifyMyPhone": "Verify my phone",
+  "verifyMyProfile": "Verify my profile",
+  "submitNewDocuments": "Submit new documents",
+  "viewStatus": "View status",
+  "backToProfile": "Back to profile",
+  "documentTypeDescription" : "Select the document type",
+  "phoneVerificationDescription": "You need to verify your phone number",
+  "profileVerificationDescription": "You need to verify your provider profile",
+  "clientVerificationDescription": "You must verify your account with your identity documents",
+  "phoneVerifiedDescription": "Your phone number is verified",
+  "profileVerifiedDescription": "Your provider profile is verified",
+  "verificationPendingDescription": "Your verification request is under review",
+  "verificationRejectedDescription": "Your request has been rejected. Contact support.",
+  
+  "verificationVerified": "Account verified",
+  "verificationVerifiedTitle": "Account verified!",
+  "verificationVerifiedMessage": "Your account has been successfully verified. You can now use all features.",
+  
+  "verificationNotStarted": "Verification not started",
+  "verificationNotStartedTitle": "Verification required",
+  "verificationNotStartedMessage": "Complete your verification to access all features.",
+  
+  "verificationPendingMessageNoDays": "Your request is under review.",
+  "processingTime": "Typical processing time: 24-48 business hours",
+  "processingTimeShort": "Processing within 24-48h",
+  "verificationInProgressCannotYet": "Your verification request is under review. You cannot {action} yet.",
+  "@verificationInProgressCannotYet": {
+    "placeholders": {
+      "action": {
+        "type": "String"
+      }
+    }
+  },
+  
+  "verificationSecurityNote": "This verification ensures platform security.",
+  "verificationPendingWait": "Your verification is under review. Please wait or submit new documents.",
+  
+  "clientVerificationRequired": "Verification required",
+  "clientVerificationForAction": "To {action}, you must verify your account with your identity documents.",
+  "@clientVerificationForAction": {
+    "placeholders": {
+      "action": {
+        "type": "String"
+      }
+    }
+  },
+  
+  "clientVerificationBenefits": "This verification ensures trust and security on our platform.",
+  
+  "verificationRejectedResubmit": "Your request was rejected. Please submit new documents to {action}.",
+  "@verificationRejectedResubmit": {
+    "placeholders": {
+      "action": {
+        "type": "String"
+      }
+    }
+  },
+
+  "accountType": "Account type",
+  "individual": "Individual",
+  "business": "Business",
+  "individualDescription": "I offer my services as an individual",
+  "businessDescription": "I represent a company or corporation",
+  
+  "businessInformation": "Business information",
+  "businessName": "Business name",
+  "businessNameRequired": "Business name *",
+  "businessNameHint": "Ex: My Company LLC",
+  "nifOptional": "Tax ID (optional)",
+  "nifHint": "Tax identification number",
+  "rccmOptional": "Registration number (optional)",
+  "rccmHint": "Commercial registration number",
+  
+  "identityDocuments": "Identity documents",
+  "documentType": "Document type",
+  "idCard": "ID Card",
+  "passport": "Passport",
+  "idCardFront": "ID Card (front)",
+  "idCardBack": "ID Card (back)",
+  "idCardFrontDescription": "Clear photo of the front of your ID card",
+  "idCardBackDescription": "Clear photo of the back of your ID card",
+  "passportDescription": "Clear photo of your passport main page",
+  
+  "businessDocumentOptional": "Business document (optional)",
+  "businessDocumentDescription": "Registration certificate or other official document",
+  
+  "photoTips": "Tips for good photos",
+  "photoTipsContent": "• Take photos in a well-lit area\\n• Make sure all text is readable\\n• Avoid reflections and shadows\\n• Maximum size: 5 MB per file",
+  
+  "informationReview": "Information review",
+  "reviewDescription": "Review your information before submitting your request.",
+  "documentsProvided": "Documents provided:",
+  "important": "Important",
+  "importantWarning": "Make sure all information is accurate. Documents provided must be valid and readable. Any incorrect information may result in rejection of your request.",
+  
+  "previous": "Previous",
+  "next": "Next",
+  "submit": "Submit",
+  "submittedInformation": "Submitted information",
+  "documents": "Documents:",
+  "processingTime": "Usual processing time: 24-48 business hours",
+  
+  "rejectionReason": "Rejection reason:",
+  "submittedDaysAgo": "{days, plural, =0{Submitted today} =1{Submitted 1 day ago} other{Submitted {days} days ago}}",
+  "@submittedDaysAgo": {
+    "placeholders": {
+      "days": {"type": "int"}
+    }
+  },
+  
+  "yourPhoneNumber": "Your phone number",
+  "sendCodeDescription": "We will send a verification code to this number.",
+  "phoneNumber": "Phone number",
+  "phoneHint": "61234567",
+  "enterPhoneNumber": "Please enter your phone number",
+  "phoneNumberTooShort": "Number too short",
+  "sendCode": "Send code",
+  
+  "enterVerificationCode": "Enter verification code",
+  "codeDescription": "A 6-digit code has been sent by email",
+ 
+  "verificationCode": "Verification code",
+  "verifyCode": "Verify code",
+  "changeNumber": "Change number",
+  "attemptsRemaining": "Attempts remaining: {attempts}",
+  "@attemptsRemaining": {
+    "placeholders": {
+      "attempts": {"type": "int"}
+    }
+  },
+  
+  "whyVerifyPhone": "Why verify your phone?",
+  "phoneVerificationBenefits": "• Protects your account from unauthorized access\\n• Allows account recovery if needed\\n• Ensures trust between users\\n• Required to publish projects and leave reviews",
+  
+  "verificationSuccess": "Phone verified successfully!",
+  "verificationSubmitted": "Verification request submitted successfully!",
+  "newCodeSent": "New code sent!",
+  "codeSent": "Verification code sent!",
+
+  "selectCountry": "Select a country",
+  "searchCountry": "Search for a country...",
+  "popularCountries": "Popular",
+  "allCountries": "All countries",
+  "country": "Country",
+  "countryCode": "Code",
+  
+  "angola": "Angola",
+  "benin": "Benin",
+  "burkinaFaso": "Burkina Faso",
+  "cameroon": "Cameroon",
+  "capeVerde": "Cape Verde",
+  "centralAfricanRepublic": "Central African Republic",
+  "chad": "Chad",
+  "congo": "Republic of the Congo",
+  "democraticRepublicCongo": "Democratic Republic of the Congo",
+  "coteDivoire": "Côte d'Ivoire",
+  "gabon": "Gabon",
+  "gambia": "Gambia",
+  "ghana": "Ghana",
+  "guinea": "Guinea",
+  "guineaBissau": "Guinea-Bissau",
+  "equatorialGuinea": "Equatorial Guinea",
+  "liberia": "Liberia",
+  "mali": "Mali",
+  "mauritania": "Mauritania",
+  "mozambique": "Mozambique",
+  "niger": "Niger",
+  "nigeria": "Nigeria",
+  "saoTome": "São Tomé and Príncipe",
+  "senegal": "Senegal",
+  "sierraLeone": "Sierra Leone",
+  "togo": "Togo",
+  "france": "France",
+  "portugal": "Portugal",
+  "spain": "Spain",
+  "italy": "Italy",
+  "germany": "Germany",
+  "unitedKingdom": "United Kingdom",
+  "switzerland": "Switzerland",
+  "belgium": "Belgium",
+  "unitedStates": "United States",
+  "canada": "Canada",
+  "brazil": "Brazil",
+  "argentina": "Argentina",
+  "china": "China",
+  "india": "India",
+  "japan": "Japan",
+  "morocco": "Morocco",
+  "tunisia": "Tunisia",
+  "algeria": "Algeria",
+  "egypt": "Egypt",
+  
+  "phoneVerificationRequired": "Phone verification required",
+  "phoneVerificationRequiredMessage": "To use this feature, you need to verify your phone number.",
+  "phoneVerificationProtection": "Phone verification protects against fake accounts",
+  "cancel": "Cancel",
+  "verifyMyPhone": "Verify my phone",
+  "verifyMyAccount" : "Verify my account",
+  "phoneVerificationForProjects": "To publish projects, you need to verify your phone number.",
+  "phoneVerificationForOffers": "To make offers, you need to verify your phone number.",
+  "phoneVerificationForMessages": "To send messages, you need to verify your phone number.",
+  "phoneVerificationForReviews": "To leave reviews, you need to verify your phone number.",
+  "phoneVerificationForDisputes": "To open a dispute, you need to verify your phone number.",
+  
+  "phoneVerificationBenefit1": "Protection against fraudulent accounts",
+  "phoneVerificationBenefit2": "Securing your account",
+  "phoneVerificationBenefit3": "Increased trust between users",
+  
+  "verify_phone_create_project": "To publish a project and receive offers from providers, you must first verify your phone number. This ensures safety and trust on our platform.",
+  "verify_phone_request_quote": "To request a personalized quote, you must verify your phone number. This step helps protect you from fraudulent requests.",
+  "verify_phone_open_dispute": "To open a dispute and protect your interests, you must first verify your phone number.",
+  "verify_phone_leave_review": "To leave a review about a provider, you must verify your phone number to prevent fake reviews.",
+  "verify_phone_start_conversation": "To contact a provider, you must verify your phone number.",
+  "verify_phone_generic": "To use this feature, you must verify your phone number.",
+
+  "verify_provider_create_service": "To offer your services and receive clients, you must first verify your provider profile. Send us your identity documents to ensure client trust.",
+  "verify_provider_make_offer": "To respond to client projects, you must verify your provider profile. This verification reassures clients about your identity.",
+  "verify_provider_open_dispute": "To open a dispute, you must first be a verified provider on our platform.",
+  "verify_provider_send_message": "To contact clients, you must verify your provider profile.",
+  "verify_provider_generic": "To use this provider feature, you must verify your profile with identity documents.",
+  "verify_provider_pending": "Your verification is in progress. Please wait or submit new documents.",
+  "loginRequired": "Login required",
+  "mustBeLoggedInTo": "You must be logged in to {actionDescription}.",
+  "profileVerificationRequired": "Profile verification required",
+  "verificationInProgressMessage": "Your verification request is under review. You cannot {actionDescription} yet.",
+  "verificationRejectedMessage": "Your verification request was rejected. Please submit new documents to {actionDescription}.",
+
+  "verified": "Verified",
+  "notVerified": "Not verified", 
+  "verificationPending": "Verification pending",
+  "verificationRejected": "Verification rejected",
+  "myProfile": "My Profile",
+  "viewAll": "View all",
+  "noServicesListed": "No services listed",
+  "services": "Services",
+  "recentProjects": "Recent projects",
+  "edit": "Edit",
+  "locationDisabled": "Location disabled",
+  "enableLocationToSeeNearby": "Enable location to see nearby {type}",
+  "retry": "Retry",
+  "locationActivated": "Location activated",
+  "nearbyCount": "{count} nearby {type}",
+  
+  "providersNearby": "providers",
+  "clientsNearby": "clients", 
+  "projectsNearby": "projects",
+  
+  "enableLocationForProviders": "Enable location to see nearby providers",
+  "enableLocationForClients": "Enable location to see nearby clients",
+  "enableLocationForProjects": "Enable location to see nearby projects",
+  "notifications": "Notifications",
+  "notifications_all": "All",
+  "notifications_unread": "Unread",
+  "notifications_read": "Read",
+  "mark_all_as_read": "Mark all as read",
+  "marked_all_as_read": "All notifications marked as read",
+  "error_loading_notifications": "Error: {error}",
+  "retry": "Retry",
+  "no_notifications_title": "No notifications",
+  "no_notifications_subtitle": "New notifications will appear here",
+  "just_now": "Just now",
+  "minutes_ago": "{minutes} min ago",
+  "hours_ago": "{hours}h ago",
+  "days_ago": "{days} day{plural} ago",
+  "priceExample": "Ex: 350,000",
+  "priceFormatHelper": "Price will be formatted automatically", 
+  "currencyLabel": "AOA",
+
+  "providerOnlyPage": "This page is for providers only.",
+  "manageMyServices": "Manage my services",
+  "noServicesYet": "You don't have any services yet",
+  "addFirstServices": "Add your first services to be visible to clients",
+  "addService": "Add service",
+  "onQuote": "On quote",
+  "edit": "Edit",
+  "delete": "Delete",
+  "confirmDeletion": "Confirm deletion",
+  "deleteServiceConfirm": "Are you sure you want to delete this service? This action is irreversible.",
+  "cancel": "Cancel",
+  "serviceDeletedSuccess": "Service deleted successfully",
+  "available": "Available",
+  "unavailable": "Unavailable",
+  "verificationRequiredMessage": "You must verify your profile to add services",
+  "verify": "Verify",
+  "verificationRequiredToSendOffer": "You must verify your profile to send an offer",
+  "completeVerificationFirst": "Please complete your profile verification before you can send offers.",
+
+  "aboutTeyaGo": "About TeyaGo",
+  "yourTrustedServicesGuide": "TeyaGo — your trusted services guide",
+  "keyFeatures": "Key features",
+  "exploreServices": "Explore services",
+  "exploreServicesDescription": "Discover a wide range of providers in many fields",
+  "compareProviders": "Compare providers",
+  "compareProvidersDescription": "Analyze profiles, ratings and reviews to make the right choice",
+  "requestQuotes": "Request quotes",
+  "requestQuotesDescription": "Easily get personalized quotes from multiple providers",
+  "shareExperience": "Share your experience",
+  "shareExperienceDescription": "Help the community by sharing your reviews and recommendations",
+
+  "acceptOfferTitle": "Accept this offer?",
+  "rejectOfferTitle": "Reject this offer?",
+  "acceptOfferConfirmation": "By accepting this offer, all other offers for this project will be automatically rejected.",
+  "rejectOfferConfirmation": "This action is irreversible. Do you really want to reject this offer?",
+  "offerAcceptedSuccessfully": "Offer accepted successfully. All other offers have been automatically rejected.",
+  "offerRejectedSuccessfully": "Offer rejected successfully",
+  "updateFailed": "Update failed",
+  "mustBeLoggedInToContact": "You must be logged in to contact a provider",
+  "cannotIdentifyProvider": "Cannot identify the provider",
+  "conversationOpenError": "Error opening conversation",
+  "contactError": "Contact error",
+  "permissionDenied": "Permission denied",
+  "dismiss": "Dismiss",
+
+  "addEvidence": "Add Evidence",
+  "evidenceDescription": "Evidence Description",
+  "description": "Description",
+  "explainWhatThisProves": "Explain what this document/image proves",
+  "pleaseEnterDescription": "Please enter a description",
+  "descriptionTooShort": "Description must be at least 10 characters long",
+  "evidenceType": "Evidence Type",
+  "image": "Image",
+  "document": "Document",
+  "selectedFile": "Selected File",
+  "removeFile": "Remove File",
+  "submitEvidence": "Submit Evidence",
+  "pleaseSelectFile": "Please select a file",
+  "fileTooLarge": "File is too large (maximum 10 MB)",
+  "evidenceAddedSuccessfully": "Evidence added successfully",
+  "errorAddingEvidence": "Error adding evidence",
+  "uploadingEvidence": "Uploading evidence...",
+  "pleaseWait": "Please wait",
+  "uploadTimeout": "Upload timeout: file too large or connection too slow",
+  "networkError": "Network error: check your internet connection",
+  "retry": "Retry",
+  "error": "Error",
+  "selectImageSource": "Select Image Source",
+  "camera": "Camera",
+  "gallery": "Gallery",
+  "fileLimitsInfo": "Accepted formats: JPG, PNG, PDF. Maximum size: 10 MB",
+  "verificationServiceNotInitialized": "Verification service not initialized",
+  "verificationServiceNotInitializedMessage": "Verification protects platform security. Please contact support if this issue persists.",
+  
+  
+  "phoneVerificationRequired": "Phone verification required",
+  "phoneVerificationForAction": "To {actionDescription}, you must verify your phone number.",
+  "@phoneVerificationForAction": {
+    "placeholders": {
+      "actionDescription": {
+        "type": "String"
+      }
+    }
+  },
+  "phoneVerificationSecurityNote": "This verification protects against fraudulent accounts and secures your account.",
+  "verifyPhone": "Verify my phone",
+  
+  
+  "providerVerificationRequired": "Provider verification required",
+  "providerVerificationForAction": "To {actionDescription}, you must verify your provider profile with your identity documents.",
+  "@providerVerificationForAction": {
+    "placeholders": {
+      "actionDescription": {
+        "type": "String"
+      }
+    }
+  },
+  "providerVerificationBenefits": "This verification increases client trust and gives you access to all provider features.",
+  "startVerification": "Start verification",
+  
+  
+  "verificationInProgress": "Verification in progress",
+  "verificationInProgressMessage": "Your verification request is under review. You cannot {actionDescription} yet.",
+  "@verificationInProgressMessage": {
+    "placeholders": {
+      "actionDescription": {
+        "type": "String"
+      }
+    }
+  },
+  
+  "verificationRejected": "Verification rejected",
+  "verificationRejectedMessage": "Your verification request was rejected. Please submit new documents to {actionDescription}.",
+  "@verificationRejectedMessage": {
+    "placeholders": {
+      "actionDescription": {
+        "type": "String"
+      }
+    }
+  },
+  
+  "viewStatus": "View status",
+  "submitNewDocuments": "Submit new documents",
+  "tryAgain": "Try again",
+  "backToProfile": "Back to profile",
+  "serviceNotInitialized": "Service not initialized",
+  "serviceNotInitializedMessage": "This service is not yet configured. Please contact support.",
+  "contactSupport": "Contact support",
+  
+  "errorOccurred": "An error occurred",
+  "unknownError": "Unknown error",
+  "pleaseContactSupport": "Please contact support if the issue persists",
+  "verificationError": "Verification error",
+
+  "editService": "Edit Service",
+  "addCompletedWork": "Add Completed Work",
+  "mainImage": "Main Image",
+  "addMainImage": "Add main image",
+  "basicInformation": "Basic Information",
+  "serviceTitle": "Service Title",
+  "pleaseEnterTitle": "Please enter a title",
+  "category": "Category",
+  "noExpertiseCategoriesSelected": "You haven't selected expertise categories yet",
+  "selectCategory": "Select a category",
+  "subcategory": "Subcategory",
+  "selectSubcategory": "Select a subcategory",
+  "description": "Description",
+  "pleaseEnterDescription": "Please enter a description",
+  "priceType": "Price Type",
+  "fixedPrice": "Fixed Price",
+  "hourlyPrice": "Hourly Price",
+  "dailyPrice": "Daily Price",
+  "negotiablePrice": "Negotiable Price",
+  "onQuote": "On Quote",
+  "priceAOA": "Price (AOA)",
+  "pleaseEnterPrice": "Please enter a price",
+  "pleaseEnterValidPrice": "Please enter a valid price",
+  "imageGallery": "Image Gallery",
+  "add": "Add",
+  "galleryImageDescription": "Add between 1 and 10 images to your gallery ({count}/10)",
+  "@galleryImageDescription": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "imageNumber": "Image {number}",
+  "@imageNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "optionalCaption": "Caption (optional)",
+  "existingImages": "Existing Images",
+  "serviceOptions": "Service Options",
+  "serviceOptionsDescription": "Add options or features included in your service",
+  "noOptionsAdded": "No options added",
+  "update": "Update",
+  "addWork": "Add Work",
+  "optionNumber": "Option {number}",
+  "@optionNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "optionName": "Option Name",
+  "optionIncludedInBasePrice": "Option included in base price",
+  "additionalPriceAOA": "Additional price (AOA)",
+  
+  "errorLoadingExpertiseCategories": "Error loading your expertise categories",
+  "errorLoadingSubcategories": "Error loading subcategories",
+  "pleaseSelectCategory": "Please select a category",
+  "pleaseSelectSubcategory": "Please select a subcategory",
+  "pleaseAddAtLeastOneGalleryImage": "Please add at least one gallery image",
+  "cannotAddMoreThan10Images": "You cannot add more than 10 images",
+  "optionMustHaveDescription": "Option \"{optionName}\" must have a description",
+  "@optionMustHaveDescription": {
+    "placeholders": {
+      "optionName": {
+        "type": "String"
+      }
+    }
+  },
+  "optionMustHavePrice": "Option \"{optionName}\" must have a price since it's not included",
+  "@optionMustHavePrice": {
+    "placeholders": {
+      "optionName": {
+        "type": "String"
+      }
+    }
+  },
+  "serviceAddedSuccessfully": "Service added successfully",
+  "serviceUpdatedSuccessfully": "Service updated successfully",
+  "error": "Error",
+  "myQuoteRequests": "My Quote Requests",
+  "myQuoteRequestsTitle": "My Quote Requests", 
+  "noQuoteRequestsYet": "You don't have any requests yet",
+  "exploreServicesAndRequest": "Explore services and make your first requests",
+  "provider": "Provider",
+  "providerName": "Provider name",
+  "budgetAmount": "Budget: {amount} AOA",
+  "budgetNotSpecified": "Budget: Not specified",
+  "requestDetailsTitle": "Request Details", 
+  "requestSubject": "Subject",
+  "dateLabel": "Date",
+  "descriptionLabel": "Description",
+  "status": "Status",
+  "createdOn": "Created on {date}",
+  "requestFrom": "Request for {provider}",
+  "viewDetails": "View details",
+  "closeDetails": "Close",
+  "refresh": "Refresh",
+  "loadingRequests": "Loading requests...",
+  "errorLoadingRequests": "Error loading requests",
+  "noRequestsFound": "No requests found",
+  "requestId": "Request #{id}",
+  "submitDate": "Submit date",
+  "lastUpdated": "Last updated",
+  "disputeDetail": "Dispute Detail",
+  "disputeNotFound": "Dispute not found",
+  "clientLabel": "Client",
+  "providerLabel": "Provider", 
+  "serviceLabel": "Service",
+  "creationDate": "Creation date",
+  "problemDescription": "Problem description",
+  "proposedSolution": "Proposed solution",
+  "evidenceAndTestimonies": "Evidence and testimonies",
+  "addEvidence": "Add evidence",
+  "noEvidenceAdded": "No evidence added",
+  "addComment": "Add comment",
+  "writeYourComment": "Write your comment...",
+  "send": "Send",
+  "loadingDispute": "Loading dispute...",
+  "refreshDispute": "Refresh dispute",
+  
+  "disputeStatusOpen": "Open",
+  "disputeStatusUnderReview": "Under review", 
+  "disputeStatusResolved": "Resolved",
+  "disputeStatusClosed": "Closed",
+  "disputeStatusUnknown": "Unknown",
+  
+  "disputeOpenMessage": "Your dispute has been opened. Our team will examine it soon.",
+  "disputeUnderReviewMessage": "Your dispute is currently being reviewed by our team.",
+  "disputeResolvedMessage": "Your dispute has been resolved. Thank you for your patience.",
+  "disputeClosedMessage": "This dispute has been closed.",
+  "disputeUnknownMessage": "Unknown status",
+  
+  "evidenceBy": "Evidence added by {user}",
+  "evidenceOn": "on {date}",
+  "downloadFile": "Download file",
+  "viewImage": "View image",
+  "disputeId": "Dispute #{id}",
+  "disputeCreatedOn": "Created on {date}",
+  "attachedFile": "Attached file",
+  "canAddEvidence": "You can add evidence while the dispute is open",
+  "disputeClosedInfo": "This dispute has been closed and can no longer be modified",
+  "favorites": "Favorites",
+  "myFavorites": "My favorites",
+  "favoriteProjects": "Favorite projects",
+  "favoriteProviders": "Favorite providers",
+  "noFavorites": "No favorites",
+  "noFavoriteProjects": "No favorite projects",
+  "noFavoriteProviders": "No favorite providers",
+  "addToFavorites": "Add to favorites",
+  "removeFromFavorites": "Remove from favorites",
+  "favoritesManagement": "Favorites management",
+  
+  "reviews": "Reviews",
+  "myReviews": "My reviews",
+  "reviewsGiven": "Reviews given",
+  "reviewsReceived": "Reviews received",
+  "noReviews": "No reviews",
+  "noReviewsGiven": "No reviews given",
+  "noReviewsReceived": "No reviews received",
+  "writeReview": "Write a review",
+  "viewAllReviews": "View all reviews",
+  "rating": "Rating",
+  "comment": "Comment",
+  "reviewTitle": "Review title",
+  "overallRating": "Overall rating",
+  "qualityRating": "Quality",
+  "punctualityRating": "Punctuality",
+  "valueRating": "Value for money",
+  "reviewDate": "Review date",
+  "verifiedReview": "Verified review",
+  "reviewSubmitted": "Review submitted successfully",
+  "noReviewsGivenSubtitle": "You haven't given any reviews to providers yet",
+  "noReviewsReceivedSubtitle": "You haven't received any reviews yet",
+  "reviewsGivenTitle": "Reviews given",
+  "reviewsReceivedTitle": "Reviews received",
+  "company": "Company", 
+  "completedProjects": "completed projects",
+  "commentAddedSuccessfully": "Comment added successfully",
+  "errorAddingComment": "Error adding comment",
+  "closeImage": "Close",
+
+  "cannotCreateComplaint": "Unable to create a complaint",
+  "cannotCreateComplaintMessage": "To create a complaint against a client, you must have at least one published service or an accepted offer on a project.",
+  "addFirstService": "Add my first service",
+  
+  "cannotCreateDispute": "Unable to create a dispute",
+  "cannotCreateDisputeMessage": "To create a dispute against a service provider, you must have at least one published project or an ongoing quote request.",
+  "postFirstProject": "Post my first project",
+  "noInteractedProviders": "No providers you have interacted with. Please make a quote request or publish a project first.",
+  "noInteractedClients": "No clients you have worked with. Wait to receive quote requests or accepted offers.",
+  "step1SelectClient": "Step 1: Select client",
+  "concernedClient": "Concerned client",
+  "pleaseSelectClient": "Please select a client",
+  "providerBio": "Provider Bio",
+  "completedProjects": "Completed Projects",
+  "projectsCompleted": "completed projects",
+  "noDataAvailable": "No data available",
+  "verifiedEvaluations": "Verified Reviews",
+  "noImagesAvailable": "No images available",
+  "reportProblem": "Report a problem",
+  "reportIssue": "Report Issue",
+  "today": "Today",
+  "yesterday": "Yesterday",
+  "daysAgo": "{count} days ago",
+  "weeksAgo": "{count} week ago",
+  "weeksAgoPlural": "{count} weeks ago",
+  "monthsAgo": "{count} month ago",
+  "monthsAgoPlural": "{count} months ago",
+  "yearsAgo": "{count} year ago",
+  "yearsAgoPlural": "{count} years ago",
+  "noReviewsYet": "No reviews yet",
+  "beFirstToReview": "Be the first to leave a review!",
+  "retry": "Retry",
+  "@retry": {
+    "description": "Button to retry an action"
+  },
+
+  "noFavoriteProviders": "No favorite providers",
+  "@noFavoriteProviders": {
+    "description": "Message when there are no favorite providers"
+  },
+
+  "exploreProvidersToAddFavorites": "Explore providers and add your favorites to find them easily",
+  "@exploreProvidersToAddFavorites": {
+    "description": "Message to encourage adding favorite providers"
+  },
+
+  "browseProjectsToAddFavorites": "Browse available projects and mark those that interest you as favorites",
+  "@browseProjectsToAddFavorites": {
+    "description": "Message to encourage adding favorite projects"
+  },
+
+  "reviews": "reviews",
+  "@reviews": {
+    "description": "Word reviews (plural)"
+  },
+
+  "removeFromFavorites": "Remove from favorites",
+  "@removeFromFavorites": {
+    "description": "Action to remove from favorites"
+  },
+
+  "confirmRemoveProviderFromFavorites": "Do you want to remove \"{name}\" from your favorite providers?",
+  "@confirmRemoveProviderFromFavorites": {
+    "description": "Confirmation message to remove a provider from favorites",
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "John Doe"
+      }
+    }
+  },
+
+  "cancel": "Cancel",
+  "@cancel": {
+    "description": "Cancel button"
+  },
+
+  "remove": "Remove",
+  "@remove": {
+    "description": "Remove/Delete button"
+  },
+
+  "providerRemovedFromFavorites": "Provider removed from favorites",
+  "@providerRemovedFromFavorites": {
+    "description": "Confirmation message after removing a provider from favorites"
+  },
+  "selectAccountTypeDescription": "Select the account type that matches your activity.",
+  "sendDocumentsDescription": "Send us your documents to verify your identity.",
+  "notProvided": "Not provided",
+  "submissionError": "Submission error",
+  "serviceDetails": "Service Details",
+  "email": "Email",
+  "username": "Username",
+  "password": "Password",
+  "confirmPassword": "Password confirmation",
+  "firstName": "First name",
+  "lastName": "Last name",
+  "phoneNumber": "Phone number",
+  "categories": "Categories",
+  "role": "Role",
+  "location": "Location",
+  "title": "Title",
+  "description": "Description",
+  "budget": "Budget",
+  "deadline": "Deadline",
+  "category": "Category",
+  
+  "errorUnauthorized": "Unauthorized. Please log in again.",
+  "errorServer": "Server error: {code}",
+  "@errorServer": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "error": "Error",
+
+"minBudgetLabel": "Minimum budget (AOA)",
+"maxBudgetLabel": "Maximum budget (AOA)",
+
+"budgetHintMin": "E.g: 5,000",
+"budgetHintMax": "E.g: 10,000",
+
+"minBudgetHelper": "Minimum amount for your project",
+"maxBudgetHelper": "Maximum amount for your project",
+
+"validAmountRequired": "Please enter a valid amount",
+"amountMustBePositive": "Amount must be greater than 0",
+"maxBudgetMustBeGreater": "Max budget must be greater than min budget",
+
+"titleRequired": "Title is required",
+"titleMinLength": "Title must be at least 10 characters",
+"descriptionRequired": "Description is required",
+"descriptionMinLength": "Description must be at least 50 characters",
+"chooseCategoryValidation": "Please choose a category",
+"locationRequired": "Location is required",
+
+"approximateBudget": "Approximate budget",
+"requestQuote": "Request a quote",
+"interventionLocation": "Location of intervention",
+"locationHint": "E.g: Luanda, Angola",
+"remoteWorkPossible": "Remote work possible",
+"remoteWorkDescription": "Provider can work remotely",
+"projectUrgency": "Project urgency",
+"notUrgent": "Not urgent",
+"moderatelyUrgent": "Moderately urgent",
+"urgent": "Urgent",
+"veryUrgent": "Very urgent",
+"desiredDeadline": "Desired deadline",
+"chooseDate": "Choose a date",
+"requiredSkills": "Required skills",
+"addSkill": "Add a skill",
+"skillHint": "E.g: Plumbing, Electricity",
+"add": "Add",
+"noSkillsAdded": "No skills added",
+"attachments": "Attachments",
+"attachmentsDescription": "Add documents or images to better describe your project",
+"file1": "File 1",
+"change": "Change",
+"choose": "Choose",
+"fileSelectionError": "File selection error: {error}",
+"@fileSelectionError": {
+  "placeholders": {
+    "error": {
+      "type": "String"
+    }
+  }
+},
+"projectPublishedSuccess": "Project published successfully!",
+"publishingError": "Publishing error: {error}",
+"@publishingError": {
+  "placeholders": {
+    "error": {
+      "type": "String"
+    }
+  }
+},
+"providersNearby": "Providers nearby",
+"clientsNearby": "Clients nearby",
+"providersCategory": "Providers - Category",
+"noProvidersFound": "No providers found in this area",
+"noClientsFound": "No clients found in this area",
+"providersFound": "{count} provider(s) found",
+"clientsFound": "{count} client(s) found",
+"locationServicesNotAvailable": "Location services are not available",
+"positionNotAvailable": "Position not available",
+"loadingDataError": "Error loading data: {error}",
+"retry": "Retry",
+"servicesOffered": "Services offered",
+"otherServices": "+{count} other services",
+"viewProfile": "View profile",
+"contact": "Contact",
+"refresh": "Refresh"
+
+}
